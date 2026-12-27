@@ -1,0 +1,221 @@
+/**
+ * TidyHomeLab — Product Catalog & Guides Metadata
+ *
+ * HOW TO UPDATE WEEKLY (2 minutes):
+ * 1. Find a great Kitchen or Home product on Amazon.com
+ * 2. Copy your Amazon SiteStripe "Text" link (after your US account is approved)
+ * 3. Paste it into the `amazonUrl` field below — or add a new object to PRODUCTS.
+ *
+ * NOTE: Do NOT hardcode exact dollar prices (e.g. "$24.99") so your site stays
+ * compliant with Amazon Associates policies without daily price updates.
+ */
+window.PRODUCTS = [
+  {
+    id: "bamboo-drawer-organizer",
+    title: "Expandable Bamboo Cutlery & Utensil Drawer Organizer",
+    category: "Kitchen",
+    budgetTier: "under-25",
+    budgetLabel: "Typically under $25",
+    bestFor: "Shallow apartment drawers",
+    whyPicked:
+      "Adjustable side trays expand to lock tightly into awkward drawer widths so wooden spoons, measuring sets, and daily cutlery stop sliding around.",
+    features: [
+      "Natural bamboo finish wipes clean easily",
+      "Expandable width fits narrow and wide drawers",
+      "Deep compartments separate utensils by use"
+    ],
+    image: "assets/prod-drawer-bamboo.jpg",
+    imageAlt: "Expandable natural bamboo drawer organizer holding cutlery and wooden utensils",
+    // Replace with your exact SiteStripe link from Amazon.com Associates
+    amazonUrl: "https://www.amazon.com/s?k=expandable+bamboo+kitchen+drawer+organizer",
+    guides: ["tiny-kitchen-organizers"]
+  },
+  {
+    id: "magnetic-spice-shelf",
+    title: "Matte Black Magnetic Fridge Spice Rack (2-Pack)",
+    category: "Kitchen",
+    budgetTier: "under-25",
+    budgetLabel: "Typically under $25",
+    bestFor: "Zero-drill renter kitchens",
+    whyPicked:
+      "Strong rear magnets turn the unused side of your refrigerator into a calm, visible spice shelf — freeing up an entire cabinet without drilling holes.",
+    features: [
+      "No tools, screws, or damage to rentals",
+      "Guard rails keep glass jars secure",
+      "Holds spices, oil cruets, and tea tins"
+    ],
+    image: "assets/prod-spice-rack.jpg",
+    imageAlt: "Matte black magnetic spice rack holding glass jars with bamboo lids",
+    amazonUrl: "https://www.amazon.com/s?k=magnetic+spice+rack+refrigerator+2+pack",
+    guides: ["tiny-kitchen-organizers"]
+  },
+  {
+    id: "rollup-dish-rack",
+    title: "Roll-Up Stainless Steel Over-Sink Drying Rack",
+    category: "Kitchen",
+    budgetTier: "under-25",
+    budgetLabel: "Typically under $25",
+    bestFor: "Tight counter space",
+    whyPicked:
+      "Replaces bulky countertop drainers completely. Use it to air-dry bowls or rinse produce straight over the sink, then roll it up into a slim drawer when done.",
+    features: [
+      "Non-slip silicone edges grip sink rims",
+      "Doubles as a heat-safe trivet for hot pans",
+      "Rolls flat for compact drawer storage"
+    ],
+    image: "assets/prod-dish-rack.jpg",
+    imageAlt: "Foldable stainless steel and charcoal roll-up dish drying rack over a ceramic sink",
+    amazonUrl: "https://www.amazon.com/s?k=roll+up+dish+drying+rack+over+sink+stainless+steel",
+    guides: ["tiny-kitchen-organizers"]
+  },
+  {
+    id: "adjustable-pan-organizer",
+    title: "Adjustable Cabinet Pot Lid & Skillet Organizer",
+    category: "Kitchen",
+    budgetTier: "25-50",
+    budgetLabel: "Typically $25–$50",
+    bestFor: "Cluttered lower cabinets",
+    whyPicked:
+      "Storing skillets and lids vertically stops you from unstacking five heavy pans just to reach one frying pan — and protects non-stick ceramic finishes from scratches.",
+    features: [
+      "Moveable dividers fit slim lids or deep skillets",
+      "Keeps heavy cookware easy to grab one-handed",
+      "Works vertically or horizontally inside cabinets"
+    ],
+    image: "assets/prod-pot-lid-rack.jpg",
+    imageAlt: "Adjustable matte cream and steel organizer holding skillets and lids vertically in cabinet",
+    amazonUrl: "https://www.amazon.com/s?k=adjustable+pan+and+pot+lid+organizer+cabinet",
+    guides: ["tiny-kitchen-organizers"]
+  },
+  {
+    id: "under-sink-sliding-rack",
+    title: "Two-Tier Sliding Under-Sink Cabinet Organizer",
+    category: "Home",
+    budgetTier: "25-50",
+    budgetLabel: "Typically $25–$50",
+    bestFor: "Deep under-sink plumbing",
+    whyPicked:
+      "Pull-out baskets turn the dark, messy space beneath your sink into two neat rows for dish soaps, cloths, and scrub brushes — with zero bottles lost at the back.",
+    features: [
+      "Smooth sliding lower tier for instant access",
+      "Wire baskets drain moisture and wipe clean",
+      "Narrow profile fits cleanly around drain pipes"
+    ],
+    image: "assets/prod-undersink.jpg",
+    imageAlt: "Two-tier sliding white under-sink organizer holding amber soap bottles and cloths",
+    amazonUrl: "https://www.amazon.com/s?k=two+tier+pull+out+under+sink+organizer",
+    guides: ["tiny-kitchen-organizers"]
+  },
+  {
+    id: "fridge-produce-bins",
+    title: "Clear Stackable Fridge & Produce Storage Bins",
+    category: "Pantry",
+    budgetTier: "under-25",
+    budgetLabel: "Typically under $25",
+    bestFor: "Reducing forgotten produce",
+    whyPicked:
+      "Grouping berries, citrus, herbs, and snacks inside crystal-clear stackable bins makes every shelf scannable in one glance so groceries actually get eaten before spoiling.",
+    features: [
+      "Built-in handles pull out like drawers",
+      "Lids allow vertical stacking to double shelf height",
+      "BPA-free clear walls show contents immediately"
+    ],
+    image: "assets/prod-fridge-bins.jpg",
+    imageAlt: "Clear stackable refrigerator bins holding limes, berries, carrots, and fresh herbs",
+    amazonUrl: "https://www.amazon.com/s?k=clear+stackable+fridge+organizer+bins+with+lids",
+    guides: ["pantry-under-25"]
+  },
+  {
+    id: "glass-bamboo-containers",
+    title: "Airtight Glass Storage Containers with Bamboo Lids",
+    category: "Pantry",
+    budgetTier: "25-50",
+    budgetLabel: "Typically $25–$50",
+    bestFor: "Prep, leftovers & open shelves",
+    whyPicked:
+      "Heavy borosilicate glass resists stains and odors far better than plastic, and uniform stackable shapes keep pantry shelves and fridge doors remarkably calm.",
+    features: [
+      "Silicone-sealed bamboo lids lock out moisture",
+      "Oven and microwave safe glass bases (without lid)",
+      "Replaces mismatched takeaway tubs"
+    ],
+    image: "assets/prod-glass-containers.jpg",
+    imageAlt: "Stackable clear glass food storage containers with bamboo lids on marble counter",
+    amazonUrl: "https://www.amazon.com/s?k=glass+food+storage+containers+with+bamboo+lids",
+    guides: ["pantry-under-25"]
+  },
+  {
+    id: "coffee-bean-canister",
+    title: "Matte Ceramic-Style Airtight Coffee Canister & Scoop",
+    category: "Coffee Bar",
+    budgetTier: "25-50",
+    budgetLabel: "Typically $25–$50",
+    bestFor: "Morning pour-over routines",
+    whyPicked:
+      "Keeping whole beans or grounds away from light and kitchen humidity preserves aroma longer — while giving your counter one sculptural, clutter-free centerpiece.",
+    features: [
+      "Opaque matte body protects beans from sunlight",
+      "Silicone gasket lid seals in freshness",
+      "Pairs cleanly with glass pour-over carafes"
+    ],
+    image: "assets/prod-coffee-canister.jpg",
+    imageAlt: "Matte cream airtight coffee bean canister with walnut lid and scoop beside glass carafe",
+    amazonUrl: "https://www.amazon.com/s?k=airtight+coffee+bean+canister+matte+white+wood+lid",
+    guides: ["coffee-corner-upgrades"]
+  },
+  {
+    id: "entryway-woven-catchall",
+    title: "Entryway Woven Rope Basket & Ceramic Catchall Set",
+    category: "Home",
+    budgetTier: "under-25",
+    budgetLabel: "Typically under $25",
+    bestFor: "Keys, mail & hallway clutter",
+    whyPicked:
+      "Small daily items spread across kitchen counters when there is no drop zone by the door. A shallow ceramic dish and soft rope basket stop clutter before it reaches your kitchen.",
+    features: [
+      "Soft woven cotton protects wood shelves",
+      "Low-profile catchall corrals keys and daily essentials",
+      "Warm neutral texture suits modern or cozy homes"
+    ],
+    image: "assets/prod-entryway-home.jpg",
+    imageAlt: "Minimalist oak entryway shelf with ceramic catchall tray, rolled linen towels, and cotton rope basket",
+    amazonUrl: "https://www.amazon.com/s?k=woven+cotton+rope+basket+ceramic+catchall+tray",
+    guides: ["pantry-under-25"]
+  }
+];
+
+window.GUIDES = [
+  {
+    slug: "guides/tiny-kitchen-organizers.html",
+    eyebrow: "Kitchen Organization",
+    title: "5 Tiny Kitchen Organizers That Actually Free Up Counter Space",
+    excerpt:
+      "Skip the gimmicky gadgets. These renter-friendly organizers reclaim vertical space, calm messy drawers, and keep small counters clear.",
+    readTime: "5 min read",
+    updated: "December 2026",
+    image: "assets/guide-tiny-kitchen.jpg",
+    imageAlt: "Organized small kitchen counter with bamboo drawer tray, magnetic spice rack, and dish rack"
+  },
+  {
+    slug: "guides/coffee-corner-upgrades.html",
+    eyebrow: "Coffee Bar",
+    title: "The Calm Coffee Corner: Practical Upgrades Under $40",
+    excerpt:
+      "How to turn a 16-inch strip of countertop into an inviting daily ritual using one wooden tray, airtight bean storage, and thoughtful clutter control.",
+    readTime: "4 min read",
+    updated: "December 2026",
+    image: "assets/guide-coffee-corner.jpg",
+    imageAlt: "Compact calm coffee bar nook on oak tray with pour-over dripper, glass jar, and stoneware mugs"
+  },
+  {
+    slug: "guides/pantry-under-25.html",
+    eyebrow: "Pantry & Fridge",
+    title: "A calmer pantry on a budget: storage staples worth keeping",
+    excerpt:
+      "You don't need a custom built-in pantry to stay organized. Start with clear visibility, stackable silhouettes, and zones that fit real groceries.",
+    readTime: "5 min read",
+    updated: "December 2026",
+    image: "assets/guide-pantry-jars.jpg",
+    imageAlt: "Minimalist pantry shelves with clear airtight jars and woven baskets"
+  }
+];

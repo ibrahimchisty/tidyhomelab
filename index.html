@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TidyHomeLab — Calm Kitchen &amp; Home Organization Finds</title>
+  <meta
+    name="description"
+    content="Practical, renter-friendly kitchen organizers, pantry staples, and calm home upgrades curated for small spaces. Honest buying guides and Amazon finds."
+  />
+  <meta property="og:title" content="TidyHomeLab — Small Spaces, Calmer Kitchens" />
+  <meta
+    property="og:description"
+    content="Curated kitchen organization guides, pantry essentials, and clutter-free home finds."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+</head>
+<body data-base="">
+  <div class="disclosure-bar" role="note">
+    <span data-disclosure-short>Reader-supported · As an Amazon Associate, TidyHomeLab earns from qualifying purchases.</span>
+    <a href="disclosure.html">Learn more</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="TidyHomeLab Home">TidyHomeLab<span class="brand-dot">.</span></a>
+      <button
+        type="button"
+        id="mobile-menu-toggle"
+        class="mobile-menu-btn"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="#guides">Guides</a>
+        <a href="#finds">Curated Finds</a>
+        <a href="#finds" data-jump-category="Kitchen">Kitchen</a>
+        <a href="#finds" data-jump-category="Pantry">Pantry</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Kitchen &amp; Home Edit</span>
+          <h1>Small spaces, calmer kitchens.</h1>
+          <p class="hero-lead">
+            Thoughtfully researched organizers, pantry staples, and everyday home upgrades chosen to reclaim counter space — without the clutter hype.
+          </p>
+          <div class="hero-actions">
+            <a href="#finds" class="btn btn-primary">Explore Curated Finds</a>
+            <a href="#guides" class="btn btn-secondary">Read the Guides</a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>Renter-friendly</strong> zero-drill picks</span>
+            <span><strong>No fluff</strong> space-saving guides</span>
+            <span><strong>Honest curation</strong> updated monthly</span>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="hero-image-frame">
+            <img
+              src="assets/hero-kitchen.jpg"
+              alt="Sunlit minimalist apartment kitchen countertop with oak cutting boards, ceramic canisters, and sage linen towel"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Guides -->
+    <section id="guides" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Editorial Guides</span>
+            <h2>Start with a simple reset.</h2>
+            <p class="section-sub">
+              Practical room-by-room guides focused on fixing real daily friction — cramped drawers, overflowing cabinets, and busy countertops.
+            </p>
+          </div>
+        </div>
+        <div id="guides-grid" class="guides-grid"></div>
+      </div>
+    </section>
+
+    <!-- Curated Finds -->
+    <section id="finds" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Catalog</span>
+            <h2>Useful finds we recommend.</h2>
+            <p class="section-sub">
+              Filter by room or typical budget tier. Every link opens Amazon.com so you always see the current price and customer reviews live.
+            </p>
+          </div>
+          <span id="finds-count" class="budget-note" aria-live="polite">9 finds</span>
+        </div>
+
+        <div class="filter-bar">
+          <div id="category-tabs" class="category-tabs" role="group" aria-label="Filter by category"></div>
+          <div class="filter-controls">
+            <label for="budget-filter" class="sr-only">Filter by budget</label>
+            <select id="budget-filter" class="input-control">
+              <option value="all">All Budgets</option>
+              <option value="under-25">Typically Under $25</option>
+              <option value="25-50">Typically $25–$50</option>
+            </select>
+            <label for="search-input" class="sr-only">Search finds</label>
+            <input
+              id="search-input"
+              type="search"
+              class="input-control"
+              placeholder="Search organizers, jars..."
+            />
+          </div>
+        </div>
+
+        <div id="products-grid" class="products-grid"></div>
+        <p class="price-disclaimer" data-price-note>
+          Product prices and availability are accurate as of the time you check Amazon and are subject to change.
+        </p>
+      </div>
+    </section>
+
+    <!-- How We Choose -->
+    <section class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Our Approach</span>
+            <h2>How we choose every piece.</h2>
+          </div>
+          <a href="about.html" class="text-link">Read our editorial standards</a>
+        </div>
+        <div class="pillars-grid">
+          <div class="pillar">
+            <div class="pillar-num">01</div>
+            <h3>Space-first function</h3>
+            <p>
+              We look for organizers that unlock vertical walls, awkward drawer widths, or deep under-sink cabinets — especially in compact apartments and rentals.
+            </p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">02</div>
+            <h3>Materials that age well</h3>
+            <p>
+              Natural bamboo, borosilicate glass, coated steel, and cotton rope clean easily and look calmer on open shelves than flimsy disposable plastic.
+            </p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">03</div>
+            <h3>Fewer, better staples</h3>
+            <p>
+              Organization should simplify your morning routine, not create another chore. We skip single-use novelty gadgets in favor of versatile basics.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <span class="eyebrow">Weekly Dispatch</span>
+            <h2>One calm home find, every Sunday.</h2>
+            <p>
+              A short, clutter-free email with our favorite practical kitchen upgrade and one quick reset tip. No spam, unsubscribe anytime.
+            </p>
+          </div>
+          <form id="newsletter-form" class="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input
+              id="newsletter-email"
+              type="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+            <div id="newsletter-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand">TidyHomeLab<span class="brand-dot">.</span></a>
+          <p class="footer-about">
+            Independent editorial guides and practical product picks for calmer kitchens, pantries, and everyday living spaces.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html#finds">All Curated Finds</a></li>
+            <li><a href="index.html#guides">Room Guides</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Guides</h4>
+          <ul>
+            <li><a href="guides/tiny-kitchen-organizers.html">Tiny Kitchen Organizers</a></li>
+            <li><a href="guides/coffee-corner-upgrades.html">Calm Coffee Corner</a></li>
+            <li><a href="guides/pantry-under-25.html">Pantry on a Budget</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="disclosure.html">Affiliate Disclosure</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-disclosure-full>
+          TidyHomeLab is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com.
+        </p>
+        <div class="footer-bottom-row">
+          <span>&copy; 2026 TidyHomeLab. All rights reserved.</span>
+          <span>Live prices and availability are shown directly on Amazon.com.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/config.js"></script>
+  <script src="data/products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
