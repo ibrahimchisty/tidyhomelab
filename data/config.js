@@ -6,7 +6,7 @@
 window.SITE_CONFIG = {
   siteName: "TidyHomeLab",
   tagline: "Small spaces, calmer kitchens.",
-  siteUrl: "https://tidyhomelab.com", // Replace with your live Netlify / Cloudflare / .com URL
+  siteUrl: "https://ibrahimchisty.github.io/tidyhomelab/", // Update if you add a custom .com domain later
   contactEmail: "hello@tidyhomelab.com", // Replace with your real email address
 
   // Replace this with your Amazon.com US Associates tracking ID (ends with -20)
