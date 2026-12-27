@@ -973,8 +973,375 @@ tr:last-child td {
   gap: 0.75rem;
 }
 
+/* ---------- Featured Lead Guide Card (Homepage Magazine Layout) ---------- */
+.guide-card-featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: stretch;
+}
+
+.guide-card-featured .guide-media {
+  aspect-ratio: auto;
+  min-height: 320px;
+}
+
+.guide-card-featured .guide-body {
+  padding: 2rem 2.25rem;
+  justify-content: center;
+}
+
+.guide-card-featured h3 {
+  font-size: clamp(1.65rem, 2.5vw, 2.15rem);
+  line-height: 1.16;
+  margin-bottom: 0.85rem;
+}
+
+.guide-card-featured p {
+  font-size: 15.5px;
+  line-height: 1.68;
+  flex: 0 0 auto;
+}
+
+/* ---------- Rich Visual Editorial Article Components ---------- */
+.article-subtitle {
+  font-size: 1.14rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  margin: 0 0 1.25rem;
+  max-width: 60ch;
+}
+
+.article-cover-figure {
+  margin: 0 0 1.75rem;
+}
+
+.article-cover-figure .article-cover {
+  margin-bottom: 0.55rem;
+}
+
+.article-caption {
+  font-size: 13px;
+  color: var(--ink-light);
+  font-style: italic;
+  text-align: center;
+}
+
+.jump-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.1rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  margin: 0 0 2rem;
+}
+
+.jump-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--ink-light);
+  margin-right: 0.35rem;
+}
+
+.jump-pill {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--sage);
+  background-color: var(--sage-soft);
+  padding: 0.3rem 0.72rem;
+  border-radius: 999px;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.jump-pill:hover {
+  background-color: var(--sage);
+  color: #ffffff;
+}
+
+.dropcap::first-letter {
+  font-family: var(--font-serif);
+  font-size: 3.35rem;
+  font-weight: 500;
+  line-height: 0.82;
+  float: left;
+  margin: 0.08rem 0.65rem 0 0;
+  color: var(--sage);
+}
+
+.swap-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2.25rem;
+}
+
+.swap-card {
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.35rem;
+  border: 1px solid var(--border);
+}
+
+.swap-card-old {
+  background-color: var(--clay-soft);
+  border-color: #e4cfc2;
+}
+
+.swap-card-new {
+  background-color: var(--sage-soft);
+  border-color: #c8d8cd;
+}
+
+.swap-card h4 {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.65rem;
+}
+
+.swap-card-old h4 {
+  color: var(--clay);
+}
+
+.swap-card-new h4 {
+  color: var(--sage);
+}
+
+.swap-card ul {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.swap-card li {
+  font-size: 14.5px;
+  line-height: 1.58;
+  color: var(--ink);
+  margin-bottom: 0.35rem;
+}
+
+.pull-quote {
+  margin: 2.25rem 0;
+  padding: 1.65rem 1.85rem;
+  background-color: var(--bg-soft);
+  border-left: 3px solid var(--clay);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+.pull-quote p {
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 2.2vw, 1.52rem);
+  line-height: 1.4;
+  color: var(--ink);
+  margin: 0 0 0.5rem;
+}
+
+.pull-quote cite {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 13px;
+  color: var(--ink-light);
+}
+
+.step-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--clay);
+  margin-top: 2.4rem;
+  margin-bottom: 0.3rem;
+}
+
+.step-heading {
+  margin-top: 0 !important;
+}
+
+.visual-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.15rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.visual-split figure {
+  margin: 0;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.visual-split img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.visual-split figcaption {
+  padding: 0.7rem 0.9rem;
+  font-size: 13px;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.checklist-box {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 1.65rem;
+  margin: 2rem 0 2.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.checklist-box h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.3rem;
+}
+
+.checklist-sub {
+  font-size: 14px;
+  color: var(--ink-muted);
+  margin: 0 0 1.1rem;
+}
+
+.checklist-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background-color: var(--bg);
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.check-row:hover {
+  border-color: var(--border-strong);
+}
+
+.check-row input[type="checkbox"] {
+  margin-top: 0.22rem;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--sage);
+  cursor: pointer;
+}
+
+.check-row span {
+  font-size: 14.5px;
+  line-height: 1.48;
+  color: var(--ink);
+}
+
+.check-row.done {
+  background-color: var(--sage-soft);
+  border-color: #c8d8cd;
+}
+
+.check-row.done span {
+  text-decoration: line-through;
+  color: var(--ink-muted);
+}
+
+.checklist-progress {
+  margin-top: 0.9rem;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sage);
+}
+
+.faq-list {
+  margin: 1.25rem 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.faq-item {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1.2rem;
+}
+
+.faq-item summary {
+  font-weight: 600;
+  font-size: 15.5px;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-size: 1.25rem;
+  color: var(--sage);
+  font-weight: 400;
+  flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item p {
+  font-size: 14.8px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+  margin: 0.7rem 0 0.15rem;
+}
+
+.next-reads {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.next-reads h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.15rem;
+}
+
+.next-reads-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 980px) {
+  .guide-card-featured {
+    grid-template-columns: 1fr;
+  }
+
+  .guide-card-featured .guide-media {
+    aspect-ratio: 16 / 10;
+    min-height: 0;
+  }
   .hero-grid,
   .newsletter-box {
     grid-template-columns: 1fr;
@@ -1022,7 +1389,10 @@ tr:last-child td {
   .guides-grid,
   .products-grid,
   .footer-grid,
-  .inline-product {
+  .inline-product,
+  .swap-grid,
+  .visual-split,
+  .next-reads-grid {
     grid-template-columns: 1fr;
   }
 

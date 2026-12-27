@@ -76,10 +76,10 @@
   if (guidesGrid && guides.length) {
     guidesGrid.innerHTML = guides
       .map(
-        (g) => `
-      <article class="guide-card">
+        (g, idx) => `
+      <article class="guide-card${idx === 0 && guides.length >= 4 ? " guide-card-featured" : ""}">
         <a href="${resolvePath(g.slug)}" class="guide-media" aria-label="Read ${escapeHtml(g.title)}">
-          <img src="${resolvePath(g.image)}" alt="${escapeHtml(g.imageAlt)}" loading="lazy" />
+          <img src="${resolvePath(g.image)}" alt="${escapeHtml(g.imageAlt)}" loading="${idx === 0 ? "eager" : "lazy"}" />
         </a>
         <div class="guide-body">
           <span class="eyebrow">${escapeHtml(g.eyebrow)}</span>
@@ -302,4 +302,49 @@
       }
     });
   }
+
+  // Interactive article checklists (saved locally in browser)
+  document.querySelectorAll("[data-checklist]").forEach((listEl) => {
+    const key = "tidyhomelab_check_" + listEl.dataset.checklist;
+    const boxes = Array.from(listEl.querySelectorAll('input[type="checkbox"]'));
+    const progressEl = document.getElementById("checklist-progress");
+
+    let saved = [];
+    try {
+      saved = JSON.parse(localStorage.getItem(key) || "[]");
+    } catch {
+      saved = [];
+    }
+
+    function syncProgress() {
+      let done = 0;
+      boxes.forEach((box, i) => {
+        const row = box.closest(".check-row");
+        if (box.checked) {
+          done += 1;
+          if (row) row.classList.add("done");
+        } else if (row) {
+          row.classList.remove("done");
+        }
+        saved[i] = box.checked;
+      });
+      if (progressEl) {
+        progressEl.textContent =
+          done === boxes.length
+            ? `All ${done} done — you're ready to shop smart!`
+            : `${done} of ${boxes.length} checked`;
+      }
+      try {
+        localStorage.setItem(key, JSON.stringify(saved));
+      } catch {
+        // Ignore storage errors in private browsing
+      }
+    }
+
+    boxes.forEach((box, i) => {
+      if (saved[i]) box.checked = true;
+      box.addEventListener("change", syncProgress);
+    });
+    syncProgress();
+  });
 })();

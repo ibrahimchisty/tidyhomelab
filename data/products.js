@@ -186,6 +186,17 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/tiny-apartment-kitchen-fixes.html",
+    eyebrow: "Featured · Real-Life Reset",
+    title: "I Stopped Fighting My Tiny Apartment Kitchen (Here Are the 5 Cheap Fixes That Stuck)",
+    excerpt:
+      "No $200 matching bin haul, no drilling into landlord tile, and no boring routines. Five renter-friendly fixes that actually keep small counters clear.",
+    readTime: "6 min read",
+    updated: "December 27, 2026",
+    image: "assets/hero-kitchen.jpg",
+    imageAlt: "Calm sunlit small apartment kitchen countertop with wooden cutting boards and ceramic canisters"
+  },
+  {
     slug: "guides/tiny-kitchen-organizers.html",
     eyebrow: "Kitchen Organization",
     title: "5 Tiny Kitchen Organizers That Actually Free Up Counter Space",
