@@ -11,7 +11,7 @@ window.SITE_CONFIG = {
 
   // Replace this with your Amazon.com US Associates tracking ID (ends with -20)
   // Example: "tidyhomelab-20"
-  amazonTag: "YOUR-US-TAG-20",
+  amazonTag: "thetidyhomela-20",
 
   // Official required disclosure wording
   shortDisclosure:
