@@ -6,7 +6,7 @@
 window.SITE_CONFIG = {
   siteName: "TidyHomeLab",
   tagline: "Small spaces, calmer kitchens.",
-  siteUrl: "https://tidyhomelab.ibrahimchisty7.workers.dev/", // Update when you add a custom .com domain
+  siteUrl: "https://tidyhomelab.thetidyhomelab.workers.dev/", // Update when you add a custom .com domain
   contactEmail: "hello@tidyhomelab.com", // Replace with your real email address
 
   // Replace this with your Amazon.com US Associates tracking ID (ends with -20)
