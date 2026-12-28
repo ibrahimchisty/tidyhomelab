@@ -1332,6 +1332,161 @@ tr:last-child td {
   gap: 1.25rem;
 }
 
+/* ---------- Long-Form SEO Components (TOC, Pros/Cons, Tip, Sources) ---------- */
+.toc-box {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--sage);
+  border-radius: var(--radius-md);
+  padding: 1.35rem 1.55rem;
+  margin: 0 0 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.toc-title {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  color: var(--sage);
+  margin: 0 0 0.75rem;
+}
+
+.toc-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.42rem 1.5rem;
+}
+
+.toc-list li {
+  font-size: 14px;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.toc-list a {
+  color: var(--ink);
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: color 0.16s ease, border-color 0.16s ease;
+}
+
+.toc-list a:hover {
+  color: var(--sage);
+  border-bottom-color: var(--sage);
+}
+
+.pros-cons-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+  margin: 1.5rem 0 2.25rem;
+}
+
+.pc-card {
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.4rem;
+  border: 1px solid var(--border);
+}
+
+.pc-pros {
+  background-color: var(--sage-soft);
+  border-color: #c8d8cd;
+}
+
+.pc-cons {
+  background-color: var(--clay-soft);
+  border-color: #e4cfc2;
+}
+
+.pc-card h3 {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin: 0 0 0.7rem;
+}
+
+.pc-pros h3 {
+  color: var(--sage);
+}
+
+.pc-cons h3 {
+  color: var(--clay);
+}
+
+.pc-card ul {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.pc-card li {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--ink);
+  margin-bottom: 0.4rem;
+}
+
+.callout-tip {
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border-strong);
+  border-left: 4px solid var(--sage);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 1.15rem 1.35rem;
+  margin: 1.75rem 0 2rem;
+}
+
+.callout-tip strong {
+  color: var(--sage);
+}
+
+.callout-tip p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.62;
+  color: var(--ink);
+}
+
+.sources-box {
+  margin: 2rem 0 1.25rem;
+  padding: 1.15rem 1.35rem;
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.sources-box h3 {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-light);
+  margin: 0 0 0.55rem;
+}
+
+.sources-box ul {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.sources-box li {
+  font-size: 13.8px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+  margin-bottom: 0.25rem;
+}
+
+.sources-box a {
+  color: var(--sage);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 980px) {
   .guide-card-featured {
@@ -1392,7 +1547,9 @@ tr:last-child td {
   .inline-product,
   .swap-grid,
   .visual-split,
-  .next-reads-grid {
+  .next-reads-grid,
+  .toc-list,
+  .pros-cons-grid {
     grid-template-columns: 1fr;
   }
 

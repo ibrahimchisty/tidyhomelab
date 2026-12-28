@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "bamboo-pantry-bins",
+    title: "3-Tier Stackable Bamboo Pantry Storage Bins (Potato & Onion Baskets)",
+    category: "Pantry",
+    budgetTier: "25-50",
+    budgetLabel: "Check live price",
+    bestFor: "Potatoes, onions, garlic & fruit",
+    whyPicked:
+      "Slatted natural bamboo walls keep produce ventilated longer, while cut-out handles and removable dividers turn one shelf into three clean, grab-and-go zones.",
+    features: [
+      "Breathable slatted bamboo sides reduce trapped moisture",
+      "Removable divider separates onions, garlic, or snacks",
+      "Stackable 3-tier design with integrated carry handles"
+    ],
+    image: "assets/prod-bamboo-pantry-bins.jpg",
+    imageAlt: "3-tier stackable bamboo pantry storage bins holding apples, lemons, onions, garlic, and potatoes",
+    amazonUrl: "https://link.amazon/B07u7Hu7x",
+    guides: ["stackable-bamboo-pantry-bins"]
+  },
+  {
     id: "kitchenaid-flex-edge-beater",
     title: "Grey Silicone Flex Edge Beater (KitchenAid 4.5–5 Qt Tilt-Head)",
     category: "Kitchen",
@@ -224,8 +243,19 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/stackable-bamboo-pantry-bins.html",
+    eyebrow: "New · Pantry & Produce Guide",
+    title: "Stackable Bamboo Pantry Storage Bins: Stop Tossing Sprouted Potatoes & Mushy Onions",
+    excerpt:
+      "A science-backed pantry reset using breathable 3-tier bamboo baskets — with comparison table, pros & cons, 5-point setup checklist, and FAQ.",
+    readTime: "8 min read",
+    updated: "December 28, 2026",
+    image: "assets/prod-bamboo-pantry-bins.jpg",
+    imageAlt: "3-tier stackable bamboo pantry storage bins holding apples, lemons, onions, garlic, and potatoes"
+  },
+  {
     slug: "guides/flex-edge-beater-review.html",
-    eyebrow: "New · KitchenAid Upgrade",
+    eyebrow: "KitchenAid Upgrade",
     title: "Stop Stopping Your Mixer Every 30 Seconds to Scrape the Bowl",
     excerpt:
       "Tired of butter and sugar clinging to the sides of your KitchenAid bowl? This grey silicone flex-edge beater sweeps the walls clean while you mix.",
