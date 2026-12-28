@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "kitchenaid-mixer-slider",
+    title: "2-in-1 Pine Wood Mixer Slider with Storage (KitchenAid 4.5–5 Qt)",
+    category: "Kitchen",
+    budgetTier: "25-50",
+    budgetLabel: "Check live price",
+    bestFor: "Heavy stand mixers & baking corners",
+    whyPicked:
+      "Glides a heavy KitchenAid 4.5–5 Qt tilt-head mixer smoothly forward from beneath upper cabinets while keeping everyday attachments tucked neatly right underneath.",
+    features: [
+      "Sized for 4.5–5 Qt KitchenAid tilt-head stand mixers",
+      "Smooth-gliding pine wood mat protects stone & wood counters",
+      "Built-in storage keeps beater, whisk & dough hook together"
+    ],
+    image: "assets/prod-mixer-slider.jpg",
+    imageAlt: "Cream stand mixer on a natural pine wood sliding caddy tray with pull-out attachment storage drawer",
+    amazonUrl: "https://link.amazon/B02QEXz21",
+    guides: ["kitchenaid-mixer-slider"]
+  },
+  {
     id: "bamboo-drawer-organizer",
     title: "Expandable Bamboo Cutlery & Utensil Drawer Organizer",
     category: "Kitchen",
@@ -186,8 +205,19 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/kitchenaid-mixer-slider.html",
+    eyebrow: "New · Baking & Counter Reset",
+    title: "Stop Dragging Your Stand Mixer Across the Counter (The Simple Wood Tray Fix)",
+    excerpt:
+      "Tired of wrenching a heavy KitchenAid 4.5–5 Qt tilt-head mixer out from under upper cabinets? This pine wood slider glides smoothly and hides attachments underneath.",
+    readTime: "4 min read",
+    updated: "December 28, 2026",
+    image: "assets/prod-mixer-slider.jpg",
+    imageAlt: "Cream stand mixer on a natural pine wood sliding caddy tray with pull-out attachment storage drawer"
+  },
+  {
     slug: "guides/tiny-apartment-kitchen-fixes.html",
-    eyebrow: "Featured · Real-Life Reset",
+    eyebrow: "Real-Life Reset",
     title: "I Stopped Fighting My Tiny Apartment Kitchen (Here Are the 5 Cheap Fixes That Stuck)",
     excerpt:
       "No $200 matching bin haul, no drilling into landlord tile, and no boring routines. Five renter-friendly fixes that actually keep small counters clear.",

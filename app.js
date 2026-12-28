@@ -23,6 +23,11 @@
     if (!rawUrl) return "#";
     try {
       const url = new URL(rawUrl);
+      const host = url.hostname.toLowerCase();
+      // Short links (amzn.to, link.amazon) already embed your Associates tag
+      if (host === "amzn.to" || host === "link.amazon") {
+        return rawUrl;
+      }
       const tag = config.amazonTag;
       if (tag && tag !== "" && !url.searchParams.has("tag")) {
         url.searchParams.set("tag", tag);
