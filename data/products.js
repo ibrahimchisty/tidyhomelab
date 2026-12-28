@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "kitchenaid-flex-edge-beater",
+    title: "Grey Silicone Flex Edge Beater (KitchenAid 4.5–5 Qt Tilt-Head)",
+    category: "Kitchen",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Cookies, cake batter & frosting",
+    whyPicked:
+      "Flexible silicone scraper edges sweep the sides of your 4.5–5 Qt KitchenAid tilt-head bowl while mixing so butter and sugar incorporate evenly without constant pauses.",
+    features: [
+      "Compatible with 4.5–5 Qt KitchenAid tilt-head bowls",
+      "Soft grey silicone edges wipe bowl walls cleanly",
+      "Cuts down on manual spatula scraping while baking"
+    ],
+    image: "assets/prod-flex-edge-beater.jpg",
+    imageAlt: "Grey silicone flex edge beater resting beside stainless steel stand mixer bowl with creamy batter",
+    amazonUrl: "https://link.amazon/B07K0u7Rv",
+    guides: ["flex-edge-beater-review"]
+  },
+  {
     id: "kitchenaid-mixer-slider",
     title: "2-in-1 Pine Wood Mixer Slider with Storage (KitchenAid 4.5–5 Qt)",
     category: "Kitchen",
@@ -205,8 +224,19 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/flex-edge-beater-review.html",
+    eyebrow: "New · KitchenAid Upgrade",
+    title: "Stop Stopping Your Mixer Every 30 Seconds to Scrape the Bowl",
+    excerpt:
+      "Tired of butter and sugar clinging to the sides of your KitchenAid bowl? This grey silicone flex-edge beater sweeps the walls clean while you mix.",
+    readTime: "4 min read",
+    updated: "December 28, 2026",
+    image: "assets/prod-flex-edge-beater.jpg",
+    imageAlt: "Grey silicone flex edge beater resting beside stainless steel stand mixer bowl with creamy batter"
+  },
+  {
     slug: "guides/kitchenaid-mixer-slider.html",
-    eyebrow: "New · Baking & Counter Reset",
+    eyebrow: "Baking & Counter Reset",
     title: "Stop Dragging Your Stand Mixer Across the Counter (The Simple Wood Tray Fix)",
     excerpt:
       "Tired of wrenching a heavy KitchenAid 4.5–5 Qt tilt-head mixer out from under upper cabinets? This pine wood slider glides smoothly and hides attachments underneath.",

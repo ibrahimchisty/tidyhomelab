@@ -82,7 +82,7 @@
     guidesGrid.innerHTML = guides
       .map(
         (g, idx) => `
-      <article class="guide-card${idx === 0 && guides.length >= 4 ? " guide-card-featured" : ""}">
+      <article class="guide-card${idx === 0 && guides.length >= 3 && guides.length % 2 === 1 ? " guide-card-featured" : ""}">
         <a href="${resolvePath(g.slug)}" class="guide-media" aria-label="Read ${escapeHtml(g.title)}">
           <img src="${resolvePath(g.image)}" alt="${escapeHtml(g.imageAlt)}" loading="${idx === 0 ? "eager" : "lazy"}" />
         </a>
