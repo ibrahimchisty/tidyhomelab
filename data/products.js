@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "ulg-door-organizer",
+    title: "ULG 5-Shelf Over the Door Hanging Storage Organizer (Dark Grey)",
+    category: "Pantry",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Pantry doors, closets, bathrooms & nurseries",
+    whyPicked:
+      "Turns one blank interior door into five deep shelves with clear front windows and 10 mesh side pockets — zero drilling, rated up to 44 lbs for everyday lightweight storage.",
+    features: [
+      "5 structured shelves with clear front viewing windows",
+      "10 mesh side pockets for wraps, tools & small grabs",
+      "No-drill over-the-door hooks in calm dark grey fabric"
+    ],
+    image: "assets/prod-door-organizer.jpg",
+    imageAlt: "Dark grey 5-shelf over the door storage organizer with clear front windows and mesh side pockets",
+    amazonUrl: "https://link.amazon/B07uRCtCg",
+    guides: ["over-the-door-storage-organizer"]
+  },
+  {
     id: "bamboo-pantry-bins",
     title: "3-Tier Stackable Bamboo Pantry Storage Bins (Potato & Onion Baskets)",
     category: "Pantry",
@@ -243,8 +262,19 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/over-the-door-storage-organizer.html",
+    eyebrow: "New · Vertical Renter Storage",
+    title: "Over the Door Storage Organizer: Turn One Blank Door Into 5 Shelves (Zero Drilling)",
+    excerpt:
+      "Unlock dead vertical space behind pantry, closet, bathroom, or nursery doors — with nickel-test door fit tips, comparison table, pros & cons, and 5-point checklist.",
+    readTime: "7 min read",
+    updated: "December 28, 2026",
+    image: "assets/prod-door-organizer.jpg",
+    imageAlt: "Dark grey 5-shelf over the door storage organizer with clear front windows and mesh side pockets"
+  },
+  {
     slug: "guides/stackable-bamboo-pantry-bins.html",
-    eyebrow: "New · Pantry & Produce Guide",
+    eyebrow: "Pantry & Produce Guide",
     title: "Stackable Bamboo Pantry Storage Bins: Stop Tossing Sprouted Potatoes & Mushy Onions",
     excerpt:
       "A science-backed pantry reset using breathable 3-tier bamboo baskets — with comparison table, pros & cons, 5-point setup checklist, and FAQ.",
