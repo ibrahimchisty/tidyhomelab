@@ -133,8 +133,29 @@ textarea {
   letter-spacing: -0.025em;
   color: var(--ink);
   display: inline-flex;
+  align-items: center;
+  gap: 0.58rem;
+  line-height: 1;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: block;
+  border-radius: 9px;
+  box-shadow: 0 2px 6px rgba(47, 82, 65, 0.18);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.brand:hover .brand-mark {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(47, 82, 65, 0.24);
+}
+
+.brand-text {
+  display: inline-flex;
   align-items: baseline;
-  gap: 0.12rem;
 }
 
 .brand-dot {
@@ -910,8 +931,17 @@ tr:last-child td {
   font-size: 1.55rem;
   color: #ffffff;
   font-weight: 600;
-  display: inline-block;
-  margin-bottom: 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  line-height: 1;
+  margin-bottom: 0.85rem;
+}
+
+.footer-brand .brand-mark {
+  width: 36px;
+  height: 36px;
+  box-shadow: 0 0 0 1px rgba(250, 248, 244, 0.2);
 }
 
 .footer-brand .brand-dot {
