@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "seinloes-framed-cabinet-organizer",
+    title: "Seinloes 2-Pack Expandable Pull Out Cabinet Organizer (Framed Cabinets)",
+    category: "Kitchen",
+    budgetTier: "25-50",
+    budgetLabel: "Check live price",
+    bestFor: "Framed cabinets with lips up to 0.4\"",
+    whyPicked:
+      "Includes raising pads so drawers clear traditional face-frame cabinet edges up to 0.4\" tall, with 3-stage full-extension slides, adjustable 12.05\"–20.4\" width, and drill-free adhesive or optional screw mounting.",
+    features: [
+      "2-pack white drawers adjust 12.05\"–20.4\" wide × 20.75\" deep × 2.8\" high",
+      "Raising pads included for framed & frameless cabinets (up to 0.4\" lip)",
+      "3-stage full-extension slides with 3 reinforced rails (40,000+ cycles)"
+    ],
+    image: "assets/prod-seinloes-drawer.jpg",
+    imageAlt: "Matte white expandable pull out cabinet organizer extended forward over raising pads clearing a cream framed Shaker cabinet lip",
+    amazonUrl: "https://link.amazon/B0dLCMmGH",
+    guides: ["pull-out-cabinet-organizer-framed-cabinets"]
+  },
+  {
     id: "paketa-pullout-organizer",
     title: "PAKETA 4-Pack Expandable Pull Out Cabinet Organizer (21\" Deep)",
     category: "Kitchen",
@@ -281,8 +300,19 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/pull-out-cabinet-organizer-framed-cabinets",
+    eyebrow: "New · Framed Cabinet Fix",
+    title: "Pull Out Cabinet Organizer for Framed Cabinets: Clear the Lip Without Drilling",
+    excerpt:
+      "Tired of sliding drawers hitting your cabinet lip? See how the Seinloes 2-pack uses raising pads (up to 0.4\" lips) and 3-stage full-extension slides — with checklist, table & FAQ.",
+    readTime: "8 min read",
+    updated: "December 29, 2026",
+    image: "assets/prod-seinloes-drawer.jpg",
+    imageAlt: "Matte white expandable pull out cabinet organizer extended forward over raising pads clearing a cream framed Shaker cabinet lip"
+  },
+  {
     slug: "guides/pull-out-cabinet-organizer.html",
-    eyebrow: "New · Lower Cabinet Reset",
+    eyebrow: "Lower Cabinet Reset",
     title: "Pull Out Cabinet Organizer: Turn Deep Lower Cabinets Into Smooth Sliding Drawers",
     excerpt:
       "A framed vs. frameless measuring guide for the PAKETA 4-pack expandable 21\" deep sliding drawers (3 rails, 65 lb capacity) — with comparison table, pros & cons, and checklist.",
