@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "paketa-pullout-organizer",
+    title: "PAKETA 4-Pack Expandable Pull Out Cabinet Organizer (21\" Deep)",
+    category: "Kitchen",
+    budgetTier: "over-50",
+    budgetLabel: "Check live price",
+    bestFor: "Deep lower cabinets, cookware & pantry cans",
+    whyPicked:
+      "Expands 12\" to 20\" wide with upgraded 3 slide rails holding up to 65 lbs — turning dark, hard-to-reach base cabinets into smooth full-depth sliding drawers.",
+    features: [
+      "4-pack expandable drawers adjust from 12\" to 20\" wide",
+      "Full 21\" depth with upgraded 3 steel slide rails",
+      "Heavy-duty 65 lb load capacity for pots, dishes & cans"
+    ],
+    image: "assets/prod-pullout-drawer.jpg",
+    imageAlt: "Matte white expandable pull out cabinet organizer inside a cream Shaker lower kitchen cabinet",
+    amazonUrl: "https://link.amazon/B0htZbBWA",
+    guides: ["pull-out-cabinet-organizer"]
+  },
+  {
     id: "ulg-door-organizer",
     title: "ULG 5-Shelf Over the Door Hanging Storage Organizer (Dark Grey)",
     category: "Pantry",
@@ -262,8 +281,19 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/pull-out-cabinet-organizer.html",
+    eyebrow: "New · Lower Cabinet Reset",
+    title: "Pull Out Cabinet Organizer: Turn Deep Lower Cabinets Into Smooth Sliding Drawers",
+    excerpt:
+      "A framed vs. frameless measuring guide for the PAKETA 4-pack expandable 21\" deep sliding drawers (3 rails, 65 lb capacity) — with comparison table, pros & cons, and checklist.",
+    readTime: "8 min read",
+    updated: "December 29, 2026",
+    image: "assets/prod-pullout-drawer.jpg",
+    imageAlt: "Matte white expandable pull out cabinet organizer slid open inside cream Shaker base cabinet"
+  },
+  {
     slug: "guides/over-the-door-storage-organizer.html",
-    eyebrow: "New · Vertical Renter Storage",
+    eyebrow: "Vertical Renter Storage",
     title: "Over the Door Storage Organizer: Turn One Blank Door Into 5 Shelves (Zero Drilling)",
     excerpt:
       "Unlock dead vertical space behind pantry, closet, bathroom, or nursery doors — with nickel-test door fit tips, comparison table, pros & cons, and 5-point checklist.",
