@@ -168,12 +168,19 @@
           <h3>${escapeHtml(p.title)}</h3>
           <p class="product-why">${escapeHtml(p.whyPicked)}</p>
           <p class="product-best"><strong>Best for:</strong> ${escapeHtml(p.bestFor)}</p>
-          <a
-            href="${escapeHtml(buildAffiliateUrl(p.amazonUrl))}"
-            class="btn btn-primary btn-sm btn-full"
-            target="_blank"
-            rel="nofollow sponsored noopener"
-          >Check Live Price on Amazon ↗</a>
+          <div class="product-actions">
+            <a
+              href="${escapeHtml(buildAffiliateUrl(p.amazonUrl))}"
+              class="btn btn-primary btn-sm btn-full"
+              target="_blank"
+              rel="nofollow sponsored noopener"
+            >Check Live Price on Amazon ↗</a>
+            <button
+              type="button"
+              class="btn-ghost-link"
+              data-quickview="${escapeHtml(p.id)}"
+            >Quick details</button>
+          </div>
         </div>
       </article>`
       )
@@ -352,4 +359,110 @@
     });
     syncProgress();
   });
+
+  // Dynamic hero counts
+  const statGuides = document.getElementById("stat-guides");
+  const statProducts = document.getElementById("stat-products");
+  if (statGuides) statGuides.textContent = String(guides.length);
+  if (statProducts) statProducts.textContent = String(products.length);
+
+  // Quick View Product Modal (Homepage)
+  const qvBackdrop = document.getElementById("quickview-backdrop");
+  const qvContent = document.getElementById("qv-content");
+  const qvClose = document.getElementById("qv-close");
+
+  function closeQuickView() {
+    if (!qvBackdrop) return;
+    qvBackdrop.hidden = true;
+    document.body.style.overflow = "";
+  }
+
+  function openQuickView(prodId) {
+    if (!qvBackdrop || !qvContent) return;
+    const p = products.find((item) => item.id === prodId);
+    if (!p) return;
+    const bullets = (p.features || []).map((f) => `<li>${escapeHtml(f)}</li>`).join("");
+    const guideSlug = p.guides && p.guides[0] ? `guides/${p.guides[0]}` : "";
+    const guideBtn = guideSlug
+      ? `<a href="${escapeHtml(resolvePath(guideSlug))}" class="btn btn-secondary btn-sm">Read Full Guide</a>`
+      : "";
+
+    qvContent.innerHTML = `
+      <div class="qv-media">
+        <img src="${escapeHtml(resolvePath(p.image))}" alt="${escapeHtml(p.imageAlt)}" />
+      </div>
+      <div class="qv-body">
+        <div class="product-meta-row">
+          <span class="eyebrow">${escapeHtml(p.category)}</span>
+          <span class="budget-note">${escapeHtml(p.budgetLabel)}</span>
+        </div>
+        <h3 id="qv-title">${escapeHtml(p.title)}</h3>
+        <p>${escapeHtml(p.whyPicked)}</p>
+        <ul>${bullets}</ul>
+        <p class="product-best" style="border:none;padding:0;margin-bottom:1.1rem;"><strong>Best for:</strong> ${escapeHtml(p.bestFor)}</p>
+        <div class="qv-buttons">
+          <a
+            href="${escapeHtml(buildAffiliateUrl(p.amazonUrl))}"
+            class="btn btn-primary btn-sm"
+            target="_blank"
+            rel="nofollow sponsored noopener"
+          >Check Live Price on Amazon ↗</a>
+          ${guideBtn}
+        </div>
+      </div>`;
+    qvBackdrop.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (qvClose) qvClose.focus();
+  }
+
+  if (productsGrid && qvBackdrop) {
+    productsGrid.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-quickview]");
+      if (btn) openQuickView(btn.dataset.quickview);
+    });
+    if (qvClose) qvClose.addEventListener("click", closeQuickView);
+    qvBackdrop.addEventListener("click", (e) => {
+      if (e.target === qvBackdrop) closeQuickView();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !qvBackdrop.hidden) closeQuickView();
+    });
+  }
+
+  // Smooth scroll-reveal for editorial sections
+  const revealEls = document.querySelectorAll(".reveal");
+  if (revealEls.length) {
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              io.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
+      );
+      revealEls.forEach((el) => io.observe(el));
+    } else {
+      revealEls.forEach((el) => el.classList.add("is-visible"));
+    }
+  }
+
+  // Reading progress bar on guide/article pages
+  if (document.querySelector(".article-cover")) {
+    const bar = document.createElement("div");
+    bar.className = "read-progress";
+    bar.setAttribute("aria-hidden", "true");
+    document.body.appendChild(bar);
+    function updateBar() {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+      bar.style.width = pct + "%";
+    }
+    window.addEventListener("scroll", updateBar, { passive: true });
+    updateBar();
+  }
 })();

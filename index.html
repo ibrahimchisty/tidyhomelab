@@ -10,20 +10,45 @@
     name="description"
     content="Practical, renter-friendly kitchen organizers, pantry staples, and calm home upgrades curated for small spaces. Honest buying guides and Amazon finds."
   />
+  <link rel="canonical" href="https://tidyhomelab.thetidyhomelab.workers.dev/" />
   <meta property="og:title" content="TidyHomeLab — Small Spaces, Calmer Kitchens" />
   <meta
     property="og:description"
     content="Curated kitchen organization guides, pantry essentials, and clutter-free home finds."
   />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tidyhomelab.thetidyhomelab.workers.dev/" />
+  <meta property="og:image" content="https://tidyhomelab.thetidyhomelab.workers.dev/assets/hero-kitchen.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TidyHomeLab — Small Spaces, Calmer Kitchens" />
+  <meta name="twitter:description" content="Visual guides, space-saving organizers, and honest home finds for small kitchens." />
+  <meta name="twitter:image" content="https://tidyhomelab.thetidyhomelab.workers.dev/assets/hero-kitchen.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "TidyHomeLab",
+      "url": "https://tidyhomelab.thetidyhomelab.workers.dev/",
+      "description": "Practical, renter-friendly kitchen organization guides, pantry storage systems, and calm home finds."
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "TidyHomeLab",
+      "url": "https://tidyhomelab.thetidyhomelab.workers.dev/",
+      "logo": "https://tidyhomelab.thetidyhomelab.workers.dev/favicon.svg"
+    }
+  </script>
 </head>
 <body data-base="">
   <div class="disclosure-bar" role="note">
@@ -43,10 +68,9 @@
       >Menu</button>
       <nav id="main-nav" class="main-nav" aria-label="Primary">
         <a href="index.html" aria-current="page">Home</a>
+        <a href="#rooms">Shop by Room</a>
         <a href="#guides">Guides</a>
         <a href="#finds">Curated Finds</a>
-        <a href="#finds" data-jump-category="Kitchen">Kitchen</a>
-        <a href="#finds" data-jump-category="Pantry">Pantry</a>
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
       </nav>
@@ -54,45 +78,150 @@
   </header>
 
   <main>
-    <!-- Hero -->
+    <!-- Layered Editorial Hero -->
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <span class="eyebrow">Kitchen &amp; Home Edit</span>
-          <h1>Small spaces, calmer kitchens.</h1>
+          <span class="eyebrow">The Kitchen &amp; Home Edit</span>
+          <h1>Small spaces,<br /><em>calmer</em> kitchens.</h1>
           <p class="hero-lead">
-            Thoughtfully researched organizers, pantry staples, and everyday home upgrades chosen to reclaim counter space — without the clutter hype.
+            Visual, renter-friendly guides and thoughtfully chosen organizers that reclaim counter space, tame deep cabinets, and keep everyday routines light.
           </p>
           <div class="hero-actions">
-            <a href="#finds" class="btn btn-primary">Explore Curated Finds</a>
+            <a href="#finds" class="btn btn-primary">Explore Curated Finds <span aria-hidden="true">→</span></a>
             <a href="#guides" class="btn btn-secondary">Read the Guides</a>
           </div>
-          <div class="hero-meta">
-            <span><strong>Renter-friendly</strong> zero-drill picks</span>
-            <span><strong>No fluff</strong> space-saving guides</span>
-            <span><strong>Honest curation</strong> updated monthly</span>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong id="stat-guides">9</strong>
+              <span>Visual Guides</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong id="stat-products">14</strong>
+              <span>Curated Finds</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong>Zero</strong>
+              <span>Clutter Hype</span>
+            </div>
           </div>
         </div>
-        <div class="hero-media">
-          <div class="hero-image-frame">
+
+        <div class="hero-collage" aria-label="Featured organized kitchen spaces">
+          <figure class="collage-main">
             <img
               src="assets/hero-kitchen.jpg"
               alt="Sunlit minimalist apartment kitchen countertop with oak cutting boards, ceramic canisters, and sage linen towel"
+              loading="eager"
             />
+          </figure>
+          <a href="guides/pull-out-cabinet-organizer" class="collage-inset collage-inset-left" aria-label="Explore pull-out cabinet organizer guide">
+            <img
+              src="assets/prod-pullout-drawer.jpg"
+              alt="Expandable matte white pull-out cabinet drawer holding ceramic plates and glass jars"
+              loading="eager"
+            />
+            <span>Cabinet Reset</span>
+          </a>
+          <a href="guides/stackable-bamboo-pantry-bins" class="collage-inset collage-inset-right" aria-label="Explore bamboo pantry bins guide">
+            <img
+              src="assets/prod-bamboo-pantry-bins.jpg"
+              alt="3-tier stackable bamboo pantry bins holding apples, lemons, onions, and potatoes"
+              loading="eager"
+            />
+            <span>Pantry Edit</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Shop by Room Strip -->
+    <section id="rooms" class="section-rooms reveal">
+      <div class="container">
+        <div class="section-header section-header-compact">
+          <div>
+            <span class="eyebrow">Browse Visually</span>
+            <h2>Shop by space.</h2>
           </div>
+          <a href="#finds" class="text-link">See all finds →</a>
+        </div>
+        <div class="rooms-grid">
+          <a href="#finds" class="room-tile" data-jump-category="Kitchen">
+            <img src="assets/prod-pullout-drawer.jpg" alt="Organized lower kitchen cabinet pull-out drawer" loading="lazy" />
+            <div class="room-scrim">
+              <span class="room-label">Kitchen</span>
+              <h3>Cabinets &amp; Drawers</h3>
+              <span class="room-cta">Browse Kitchen →</span>
+            </div>
+          </a>
+          <a href="#finds" class="room-tile" data-jump-category="Pantry">
+            <img src="assets/prod-bamboo-pantry-bins.jpg" alt="Stackable bamboo pantry storage bins" loading="lazy" />
+            <div class="room-scrim">
+              <span class="room-label">Pantry</span>
+              <h3>Produce &amp; Dry Goods</h3>
+              <span class="room-cta">Browse Pantry →</span>
+            </div>
+          </a>
+          <a href="#finds" class="room-tile" data-jump-category="Coffee Bar">
+            <img src="assets/guide-coffee-corner.jpg" alt="Minimalist warm oak home coffee bar nook" loading="lazy" />
+            <div class="room-scrim">
+              <span class="room-label">Morning Ritual</span>
+              <h3>Calm Coffee Corners</h3>
+              <span class="room-cta">Browse Coffee Bar →</span>
+            </div>
+          </a>
+          <a href="#finds" class="room-tile" data-jump-category="Home">
+            <img src="assets/prod-door-organizer.jpg" alt="Dark grey over-the-door hanging organizer" loading="lazy" />
+            <div class="room-scrim">
+              <span class="room-label">Small Spaces</span>
+              <h3>Doors &amp; Entryways</h3>
+              <span class="room-cta">Browse Home →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seasonal Sage Editorial Spotlight -->
+    <section class="spotlight-band reveal">
+      <div class="container spotlight-grid">
+        <div class="spotlight-copy">
+          <span class="eyebrow eyebrow-light">January 2027 Reset</span>
+          <h2>Start the year with one calmer cabinet.</h2>
+          <p>
+            Skip the overwhelming weekend overhaul. Our three newest deep-dive guides tackle the exact spots that save the most space in real US apartments — with measuring checklists, pros &amp; cons, and zero drilling required.
+          </p>
+          <div class="spotlight-actions">
+            <a href="guides/pull-out-cabinet-organizer" class="btn btn-light">Read the Pull-Out Guide →</a>
+            <a href="guides/over-the-door-storage-organizer" class="btn btn-outline-light">Door Storage Ideas</a>
+          </div>
+        </div>
+        <div class="spotlight-stack" aria-hidden="true">
+          <a href="guides/stackable-bamboo-pantry-bins" class="stack-card stack-back">
+            <img src="assets/prod-bamboo-pantry-bins.jpg" alt="" loading="lazy" />
+          </a>
+          <a href="guides/over-the-door-storage-organizer" class="stack-card stack-mid">
+            <img src="assets/prod-door-organizer.jpg" alt="" loading="lazy" />
+          </a>
+          <a href="guides/pull-out-cabinet-organizer" class="stack-card stack-front">
+            <img src="assets/prod-pullout-drawer.jpg" alt="" loading="lazy" />
+            <div class="stack-caption">New · 8 min read</div>
+          </a>
         </div>
       </div>
     </section>
 
     <!-- Featured Guides -->
-    <section id="guides" class="section section-tinted">
+    <section id="guides" class="section section-tinted reveal">
       <div class="container">
         <div class="section-header">
           <div>
             <span class="eyebrow">Editorial Guides</span>
-            <h2>Start with a simple reset.</h2>
+            <h2>Room-by-room visual resets.</h2>
             <p class="section-sub">
-              Practical room-by-room guides focused on fixing real daily friction — cramped drawers, overflowing cabinets, and busy countertops.
+              In-depth, honest guides with comparison tables, interactive measuring checklists, and food-safe storage research.
             </p>
           </div>
         </div>
@@ -101,17 +230,17 @@
     </section>
 
     <!-- Curated Finds -->
-    <section id="finds" class="section">
+    <section id="finds" class="section reveal">
       <div class="container">
         <div class="section-header">
           <div>
             <span class="eyebrow">Curated Catalog</span>
             <h2>Useful finds we recommend.</h2>
             <p class="section-sub">
-              Filter by room or typical budget tier. Every link opens Amazon.com so you always see the current price and customer reviews live.
+              Filter by room or budget tier, click <strong>Quick details</strong> to inspect specs, or check live pricing straight on Amazon.com.
             </p>
           </div>
-          <span id="finds-count" class="budget-note" aria-live="polite">9 finds</span>
+          <span id="finds-count" class="budget-note" aria-live="polite">14 finds</span>
         </div>
 
         <div class="filter-bar">
@@ -141,44 +270,53 @@
       </div>
     </section>
 
-    <!-- How We Choose -->
-    <section class="section section-tinted">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="eyebrow">Our Approach</span>
-            <h2>How we choose every piece.</h2>
+    <!-- Visual Approach / Editorial Standards Split -->
+    <section class="section section-tinted reveal">
+      <div class="container approach-split">
+        <div class="approach-media">
+          <img
+            src="assets/guide-coffee-corner.jpg"
+            alt="Calm morning coffee nook styled on an oak wood tray with ceramic mugs and glass canister"
+            loading="lazy"
+          />
+          <div class="approach-caption-card">
+            <span class="eyebrow">Our Standard</span>
+            <p>“Calm spaces come from fewer, better-sized basics — never overflowing matching bins.”</p>
           </div>
-          <a href="about.html" class="text-link">Read our editorial standards</a>
         </div>
-        <div class="pillars-grid">
-          <div class="pillar">
-            <div class="pillar-num">01</div>
-            <h3>Space-first function</h3>
-            <p>
-              We look for organizers that unlock vertical walls, awkward drawer widths, or deep under-sink cabinets — especially in compact apartments and rentals.
-            </p>
+        <div class="approach-copy">
+          <span class="eyebrow">Why Readers Trust Us</span>
+          <h2>How we choose every piece.</h2>
+          <div class="approach-list">
+            <div class="approach-item">
+              <div class="pillar-num">01</div>
+              <div>
+                <h3>Space-first function</h3>
+                <p>Organizers that unlock blank doors, deep base cabinets, awkward drawer widths, and fridge sides — built for real apartments.</p>
+              </div>
+            </div>
+            <div class="approach-item">
+              <div class="pillar-num">02</div>
+              <div>
+                <h3>Materials that age well</h3>
+                <p>Natural bamboo, borosilicate glass, coated steel, pine wood, and woven cotton clean easily and look serene in plain sight.</p>
+              </div>
+            </div>
+            <div class="approach-item">
+              <div class="pillar-num">03</div>
+              <div>
+                <h3>Honest, zero-hype picks</h3>
+                <p>We stick to real product specs, add measuring checklists to prevent returns, and never hardcode fake prices or unverified ratings.</p>
+              </div>
+            </div>
           </div>
-          <div class="pillar">
-            <div class="pillar-num">02</div>
-            <h3>Materials that age well</h3>
-            <p>
-              Natural bamboo, borosilicate glass, coated steel, and cotton rope clean easily and look calmer on open shelves than flimsy disposable plastic.
-            </p>
-          </div>
-          <div class="pillar">
-            <div class="pillar-num">03</div>
-            <h3>Fewer, better staples</h3>
-            <p>
-              Organization should simplify your morning routine, not create another chore. We skip single-use novelty gadgets in favor of versatile basics.
-            </p>
-          </div>
+          <a href="about.html" class="text-link">Read our full editorial standards →</a>
         </div>
       </div>
     </section>
 
     <!-- Newsletter -->
-    <section class="section">
+    <section class="section reveal">
       <div class="container">
         <div class="newsletter-box">
           <div>
@@ -205,6 +343,14 @@
     </section>
   </main>
 
+  <!-- Quick View Product Modal -->
+  <div id="quickview-backdrop" class="qv-backdrop" hidden>
+    <div class="qv-dialog" role="dialog" aria-modal="true" aria-labelledby="qv-title">
+      <button type="button" id="qv-close" class="qv-close" aria-label="Close quick view">&times;</button>
+      <div id="qv-content" class="qv-grid"></div>
+    </div>
+  </div>
+
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
@@ -217,18 +363,20 @@
         <div class="footer-col">
           <h4>Explore</h4>
           <ul>
-            <li><a href="index.html#finds">All Curated Finds</a></li>
-            <li><a href="index.html#guides">Room Guides</a></li>
+            <li><a href="#rooms">Shop by Room</a></li>
+            <li><a href="#finds">All Curated Finds</a></li>
+            <li><a href="#guides">Room Guides</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Guides</h4>
+          <h4>Latest Guides</h4>
           <ul>
-            <li><a href="guides/tiny-kitchen-organizers.html">Tiny Kitchen Organizers</a></li>
-            <li><a href="guides/coffee-corner-upgrades.html">Calm Coffee Corner</a></li>
-            <li><a href="guides/pantry-under-25.html">Pantry on a Budget</a></li>
+            <li><a href="guides/pull-out-cabinet-organizer">Pull Out Cabinet Organizer</a></li>
+            <li><a href="guides/over-the-door-storage-organizer">Over the Door Organizer</a></li>
+            <li><a href="guides/stackable-bamboo-pantry-bins">Bamboo Pantry Bins</a></li>
+            <li><a href="guides/kitchenaid-mixer-slider">Stand Mixer Slider Fix</a></li>
           </ul>
         </div>
         <div class="footer-col">
