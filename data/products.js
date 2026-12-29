@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "kitsure-dish-drying-rack",
+    title: "Kitsure Compact Black Dish Drying Rack (12\"W × 15.5\"L × 5\"H)",
+    category: "Kitchen",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Small apartment counters & undermount sinks",
+    whyPicked:
+      "Low-profile 12\" × 15.5\" × 5\" rust-proof black dish rack holds up to 10 plates plus bowls and glasses, with a rotatable removable drain spout and detachable 2-slot cutlery caddy.",
+    features: [
+      "Compact 12\"W × 15.5\"L × 5\"H footprint (lightweight 2.64 lbs)",
+      "Rotatable & removable drain spout + plastic drainboard",
+      "Detachable 2-compartment cutlery caddy & slip-resistant base"
+    ],
+    image: "assets/prod-kitsure-dish-rack.jpg",
+    imageAlt: "Compact matte black Kitsure dish drying rack beside a white undermount kitchen sink holding ceramic plates, bowls, glasses, and detachable cutlery caddy",
+    amazonUrl: "https://link.amazon/B01r0iDmD",
+    guides: ["small-dish-drying-rack"]
+  },
+  {
     id: "seinloes-framed-cabinet-organizer",
     title: "Seinloes 2-Pack Expandable Pull Out Cabinet Organizer (Framed Cabinets)",
     category: "Kitchen",
@@ -300,8 +319,19 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/small-dish-drying-rack",
+    eyebrow: "New · Small Counter Fix",
+    title: "Small Dish Drying Rack for Kitchen Counter: Keep Tiny Sinks Calm & Dry",
+    excerpt:
+      "A compact 12\" × 15.5\" × 5\" black dish rack holding 10 plates with a rotatable drain spout and detachable cutlery caddy — plus sink-lip tips, comparison table & FAQ.",
+    readTime: "7 min read",
+    updated: "December 29, 2026",
+    image: "assets/prod-kitsure-dish-rack.jpg",
+    imageAlt: "Compact matte black Kitsure dish drying rack beside a white undermount kitchen sink"
+  },
+  {
     slug: "guides/pull-out-cabinet-organizer-framed-cabinets",
-    eyebrow: "New · Framed Cabinet Fix",
+    eyebrow: "Framed Cabinet Fix",
     title: "Pull Out Cabinet Organizer for Framed Cabinets: Clear the Lip Without Drilling",
     excerpt:
       "Tired of sliding drawers hitting your cabinet lip? See how the Seinloes 2-pack uses raising pads (up to 0.4\" lips) and 3-stage full-extension slides — with checklist, table & FAQ.",
