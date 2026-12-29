@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>TidyHomeLab — Calm Kitchen &amp; Home Finds</title>
     <link>https://tidyhomelab.thetidyhomelab.workers.dev/</link>
     <description>Practical, renter-friendly small kitchen organizers, pantry staples, and calm home upgrades.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:59:00 +0000</lastBuildDate>
+    <atom:link href="https://tidyhomelab.thetidyhomelab.workers.dev/pinterest-feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 29 Dec 2026 17:08:00 +0000</lastBuildDate>
 
     <item>
       <title>Pull Out Cabinet Organizer for Framed Cabinets (Raising Pads Included!)</title>
@@ -13,7 +14,7 @@
       <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/pull-out-cabinet-organizer-framed-cabinets</guid>
       <pubDate>Tue, 29 Dec 2026 09:59:00 +0000</pubDate>
       <description>Tired of stick-on drawers hitting your cabinet lip? This Seinloes 2-pack expandable pull out cabinet organizer includes raising pads for framed cabinets up to 0.4 inches, plus 3-stage full-extension slides (12.05-20.4 in. wide). #pulloutdrawers #framedcabinets #kitchenorganization #renterfriendly #amazonkitchenfinds</description>
-      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-seinloes-drawer.jpg" type="image/jpeg" />
+      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-seinloes-drawer.jpg" length="175275" type="image/jpeg" />
       <media:content url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-seinloes-drawer.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
 
@@ -23,7 +24,7 @@
       <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/pull-out-cabinet-organizer</guid>
       <pubDate>Tue, 29 Dec 2026 06:56:00 +0000</pubDate>
       <description>Stop crawling into dark kitchen cabinets! This expandable 4-pack pull out cabinet organizer adjusts 12-20 inches wide, 21 inches deep, with 3 slide rails holding up to 65 lbs. #pulloutdrawers #cabinetorganization #kitchenorganization #pantryreset #amazonkitchenfinds</description>
-      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-pullout-drawer.jpg" type="image/jpeg" />
+      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-pullout-drawer.jpg" length="174432" type="image/jpeg" />
       <media:content url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-pullout-drawer.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
 
@@ -33,77 +34,77 @@
       <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/over-the-door-storage-organizer</guid>
       <pubDate>Mon, 28 Dec 2026 14:35:00 +0000</pubDate>
       <description>Short on pantry, bathroom, or closet shelves? This dark grey 5-shelf over the door storage organizer has clear windows, 10 mesh side pockets, and zero screws. #overthedoororganizer #pantryorganization #renterfriendly #smallapartment #amazonhomefinds</description>
-      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-door-organizer.jpg" type="image/jpeg" />
+      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-door-organizer.jpg" length="158625" type="image/jpeg" />
       <media:content url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-door-organizer.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
 
     <item>
       <title>Stop Tossing Sprouted Potatoes &amp; Mushy Onions (3-Tier Bamboo Bins)</title>
-      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/stackable-bamboo-pantry-bins.html</link>
-      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/stackable-bamboo-pantry-bins.html</guid>
+      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/stackable-bamboo-pantry-bins</link>
+      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/stackable-bamboo-pantry-bins</guid>
       <pubDate>Mon, 28 Dec 2026 07:18:00 +0000</pubDate>
       <description>Swap suffocating grocery bags for 3-tier stackable bamboo pantry storage bins with removable dividers and breathable slats — ideal for potatoes, onions, garlic, and fruit. #pantryorganization #bamboobins #producestorage #smallkitchen #amazonkitchenfinds</description>
-      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-bamboo-pantry-bins.jpg" type="image/jpeg" />
+      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-bamboo-pantry-bins.jpg" length="193185" type="image/jpeg" />
       <media:content url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-bamboo-pantry-bins.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
 
     <item>
       <title>Stop Pausing Your Mixer Just to Scrape the Bowl (Flex Edge Beater)</title>
-      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/flex-edge-beater-review.html</link>
-      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/flex-edge-beater-review.html</guid>
+      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/flex-edge-beater-review</link>
+      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/flex-edge-beater-review</guid>
       <pubDate>Mon, 28 Dec 2026 06:25:00 +0000</pubDate>
       <description>Swap your flat paddle for a grey silicone flex-edge beater that fits 4.5-5 Qt KitchenAid tilt-head bowls and wipes the sides clean as you mix. #kitchenaid #bakingtips #cookiebaking #amazonkitchenfinds #kitchenupgrades</description>
-      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-flex-edge-beater.jpg" type="image/jpeg" />
+      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-flex-edge-beater.jpg" length="172351" type="image/jpeg" />
       <media:content url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-flex-edge-beater.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
 
     <item>
       <title>Stop Dragging Your Stand Mixer Across the Counter (2-in-1 Wood Slider)</title>
-      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/kitchenaid-mixer-slider.html</link>
-      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/kitchenaid-mixer-slider.html</guid>
+      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/kitchenaid-mixer-slider</link>
+      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/kitchenaid-mixer-slider</guid>
       <pubDate>Mon, 28 Dec 2026 05:00:00 +0000</pubDate>
       <description>Slide your heavy KitchenAid 4.5-5 Qt tilt-head mixer smoothly forward from under upper cabinets while keeping everyday attachments tucked neatly underneath. #kitchenaid #bakinghacks #kitchenorganization #counterspace #amazonkitchenfinds</description>
-      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-mixer-slider.jpg" type="image/jpeg" />
+      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-mixer-slider.jpg" length="167993" type="image/jpeg" />
       <media:content url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-mixer-slider.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
 
     <item>
       <title>I Stopped Fighting My Tiny Apartment Kitchen (5 Cheap Fixes That Stuck)</title>
-      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/tiny-apartment-kitchen-fixes.html</link>
-      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/tiny-apartment-kitchen-fixes.html</guid>
+      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/tiny-apartment-kitchen-fixes</link>
+      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/tiny-apartment-kitchen-fixes</guid>
       <pubDate>Sun, 27 Dec 2026 18:30:00 +0000</pubDate>
       <description>No $200 matching plastic bin haul and zero drilling into landlord tile. Five renter-friendly kitchen swaps that actually keep small apartment counters clear. #smallapartmentkitchen #renterfriendly #kitchenorganization #tidyhome</description>
-      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-apartment-kitchen.jpg" type="image/jpeg" />
+      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-apartment-kitchen.jpg" length="168186" type="image/jpeg" />
       <media:content url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-apartment-kitchen.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
 
     <item>
       <title>5 Tiny Kitchen Organizers That Actually Free Up Counter Space</title>
-      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/tiny-kitchen-organizers.html</link>
-      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/tiny-kitchen-organizers.html</guid>
+      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/tiny-kitchen-organizers</link>
+      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/tiny-kitchen-organizers</guid>
       <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
       <description>Short on counter space? These 5 practical, no-drill organizers reclaim awkward drawers, fridge sides, and deep lower cabinets in small apartments. #smallkitchen #kitchenorganization #apartmentliving #renterhacks</description>
-      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-tiny-kitchen.jpg" type="image/jpeg" />
+      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-tiny-kitchen.jpg" length="212285" type="image/jpeg" />
       <media:content url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-tiny-kitchen.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
 
     <item>
       <title>The Calm Coffee Corner: Practical Upgrades Under $40</title>
-      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/coffee-corner-upgrades.html</link>
-      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/coffee-corner-upgrades.html</guid>
+      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/coffee-corner-upgrades</link>
+      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/coffee-corner-upgrades</guid>
       <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
       <description>Turn a 16-inch strip of countertop into a peaceful morning ritual using one wooden tray, airtight bean storage, and two everyday mugs. #coffeebar #coffeecorner #morningritual #cozykitchen</description>
-      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-coffee-corner.jpg" type="image/jpeg" />
+      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-coffee-corner.jpg" length="150117" type="image/jpeg" />
       <media:content url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-coffee-corner.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
 
     <item>
       <title>A Calmer Pantry on a Budget: Storage Staples Worth Keeping</title>
-      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/pantry-under-25.html</link>
-      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/pantry-under-25.html</guid>
+      <link>https://tidyhomelab.thetidyhomelab.workers.dev/guides/pantry-under-25</link>
+      <guid isPermaLink="true">https://tidyhomelab.thetidyhomelab.workers.dev/guides/pantry-under-25</guid>
       <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
       <description>Skip over-decanting every box of crackers. Start with clear visibility, stackable glass storage, and simple eye-level zones that fit real weekly groceries. #pantryorganization #budgetorganization #fridgeorganization #kitchenpantry</description>
-      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-pantry-budget.jpg" type="image/jpeg" />
+      <enclosure url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-pantry-budget.jpg" length="206079" type="image/jpeg" />
       <media:content url="https://tidyhomelab.thetidyhomelab.workers.dev/pins/pin-pantry-budget.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
   </channel>
