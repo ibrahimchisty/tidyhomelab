@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "gashell-wire-shelf-covers",
+    title: "Gashell 4-Pack Bamboo Wire Shelf Covers (33\"W × 16\"D × 2.5\"H)",
+    category: "Pantry",
+    budgetTier: "over-50",
+    budgetLabel: "Check live price",
+    bestFor: "Wire pantry shelves, closets & small jars",
+    whyPicked:
+      "Turns cold, bumpy wire racks into warm, flat wood-toned shelving in seconds — hand-sanded waterproof bamboo snaps on with zero tools so spice jars and bags stop tipping.",
+    features: [
+      "4-pack natural bamboo covers (33\"W × 16\"D × 2.5\"H; other sizes on listing)",
+      "Hand-sanded waterproof & scratch-resistant protective finish",
+      "Tool-free snap-on connectors (detachable & wobble-free)"
+    ],
+    image: "assets/prod-gashell-wire-covers.jpg",
+    imageAlt: "Natural honey-toned bamboo wire shelf covers snapped over white metal pantry shelves holding spice jars, glass pasta canisters, and canned tomatoes",
+    amazonUrl: "https://link.amazon/B0eegycOx",
+    guides: ["small-pantry-shelving-ideas"]
+  },
+  {
     id: "kitsure-dish-drying-rack",
     title: "Kitsure Compact Black Dish Drying Rack (12\"W × 15.5\"L × 5\"H)",
     category: "Kitchen",
