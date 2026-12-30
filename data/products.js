@@ -338,8 +338,63 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/how-to-cover-wire-pantry-shelves",
+    eyebrow: "New · Wire Shelf Fix",
+    title: "How to Cover Wire Pantry Shelves Without Replacing Them (3 Easy Renter Fixes)",
+    excerpt:
+      "Stop spice jars tipping through bare metal grids. Compare snap-on bamboo covers, thin plastic liners, and flat-bottom bins — plus wire shelf weight-limit safety.",
+    readTime: "7 min read",
+    updated: "December 30, 2026",
+    image: "assets/prod-cover-wire-shelves.jpg",
+    imageAlt: "Before and after apartment wire pantry shelves upgraded with bamboo snap-on shelf covers"
+  },
+  {
+    slug: "guides/wood-vs-wire-pantry-shelving",
+    eyebrow: "Shelving Comparison",
+    title: "Wood Pantry Shelving vs. Wire Shelving: Which Holds Up Better in Real Kitchens?",
+    excerpt:
+      "Honest side-by-side look at airflow, humidity, sagging, and spills — plus the tool-free hybrid upgrade that gives renters warm wood grain over existing wire.",
+    readTime: "7 min read",
+    updated: "December 30, 2026",
+    image: "assets/prod-wood-vs-wire.jpg",
+    imageAlt: "Solid oak wood pantry shelves beside sage powder-coated wire shelving"
+  },
+  {
+    slug: "guides/narrow-pantry-organization-ideas",
+    eyebrow: "Narrow Closet Reset",
+    title: "Narrow Pantry Organization Ideas: Smart Shelving for Skinny Closets & Tight Gaps",
+    excerpt:
+      "Maximize skinny 12-to-18-inch pantries using shallow shelf depth math, rectangular canisters, door pockets, and deep lower pull-out drawers.",
+    readTime: "7 min read",
+    updated: "December 30, 2026",
+    image: "assets/prod-narrow-pantry.jpg",
+    imageAlt: "Narrow 18-inch apartment pantry closet with hanging door organizer and slim canisters"
+  },
+  {
+    slug: "guides/floating-shelves-small-kitchen",
+    eyebrow: "Small Kitchen Wall",
+    title: "Floating Shelves for Small Kitchens: Honest Renter-Safe Guide (What Actually Holds)",
+    excerpt:
+      "Stud vs. drywall anchor ratings, grease-zone warnings, 18-inch clearance rules, and zero-drill alternatives if your lease bans holes.",
+    readTime: "7 min read",
+    updated: "December 30, 2026",
+    image: "assets/prod-floating-shelves.jpg",
+    imageAlt: "Two natural white oak floating shelves above a calm small kitchen counter"
+  },
+  {
+    slug: "guides/pull-out-pantry-shelves-vs-fixed",
+    eyebrow: "Cabinet Layout Guide",
+    title: "Pull-Out Pantry Shelves vs. Fixed Shelves: Which Layout Stops Clutter Faster?",
+    excerpt:
+      "Where full-extension drawers beat fixed shelves in 24-inch-deep cabinets, where fixed shelves still win, and how to pick a 2-pack vs. 4-pack.",
+    readTime: "7 min read",
+    updated: "December 30, 2026",
+    image: "assets/prod-pullout-pantry.jpg",
+    imageAlt: "Tall cream Shaker pantry cabinet with two smooth pull-out sliding drawers"
+  },
+  {
     slug: "guides/small-pantry-shelving-ideas",
-    eyebrow: "New · Jan 2027 Pantry Reset",
+    eyebrow: "Jan 2027 Pantry Reset",
     title: "Small Pantry Shelving Ideas: 7 Renter-Friendly Upgrades That Actually Stick",
     excerpt:
       "Fix wobbly wire pantry shelves, add warm wood-toned liners, reclaim your pantry door, and check real weight limits — with shelf-zone map, comparison table & 6-point checklist.",
