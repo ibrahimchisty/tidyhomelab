@@ -319,8 +319,19 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/small-pantry-shelving-ideas",
+    eyebrow: "New · Jan 2027 Pantry Reset",
+    title: "Small Pantry Shelving Ideas: 7 Renter-Friendly Upgrades That Actually Stick",
+    excerpt:
+      "Fix wobbly wire pantry shelves, add warm wood-toned liners, reclaim your pantry door, and check real weight limits — with shelf-zone map, comparison table & 6-point checklist.",
+    readTime: "9 min read",
+    updated: "December 30, 2026",
+    image: "assets/prod-small-pantry-shelving.jpg",
+    imageAlt: "Small US apartment pantry closet with upgraded wire shelves, bamboo bins, over-the-door organizer, and bottom pull-out drawer"
+  },
+  {
     slug: "guides/small-dish-drying-rack",
-    eyebrow: "New · Small Counter Fix",
+    eyebrow: "Small Counter Fix",
     title: "Small Dish Drying Rack for Kitchen Counter: Keep Tiny Sinks Calm & Dry",
     excerpt:
       "A compact 12\" × 15.5\" × 5\" black dish rack holding 10 plates with a rotatable drain spout and detachable cutlery caddy — plus sink-lip tips, comparison table & FAQ.",
