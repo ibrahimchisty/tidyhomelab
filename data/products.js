@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "cosori-electric-kettle",
+    title: "Cosori 1.7L Glass Electric Kettle (No Plastic Contact, Black)",
+    category: "Kitchen",
+    budgetTier: "25-50",
+    budgetLabel: "Check live price",
+    bestFor: "Daily tea, pour-over coffee & cozy winter mornings",
+    whyPicked:
+      "Clear borosilicate glass with a stainless steel inner lid and filter means zero plastic touches boiling water — 1500W element boils 2 cups under 3 minutes with Strix auto shut-off and boil-dry protection.",
+    features: [
+      "1.7L borosilicate glass + stainless steel inner lid & spout filter",
+      "1500W rapid boil (0.5L / 2 cups in under 3 minutes)",
+      "Strix thermostat auto shut-off (30 sec) + wide-mouth cleaning"
+    ],
+    image: "assets/prod-cosori-kettle.jpg",
+    imageAlt: "Smiling woman in a sage knit cardigan pouring steaming hot water from the black and glass 1.7L Cosori electric kettle into a stoneware tea mug on a bright snowy morning",
+    amazonUrl: "https://link.amazon/B08n6kiZ6",
+    guides: ["cosori-electric-kettle"]
+  },
+  {
     id: "levoit-top-fill-humidifier",
     title: "Levoit Top-Fill Cool Mist Humidifier (Classic 160, 2.5L)",
     category: "Home",
@@ -413,6 +432,17 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/cosori-electric-kettle",
+    eyebrow: "New · Winter Tea & Coffee",
+    title: "Cosori Electric Kettle Review (1.7L Glass): Fast, Plastic-Free Boiling",
+    excerpt:
+      "Borosilicate glass with stainless steel inner lid & filter (no plastic contact), 1500W fast boil under 3 minutes, Strix auto shut-off, cold-tap safety & easy vinegar descaling.",
+    readTime: "6 min read",
+    updated: "December 31, 2026",
+    image: "assets/prod-cosori-kettle.jpg",
+    imageAlt: "Smiling woman in a sage knit cardigan pouring steaming hot water from the black and glass 1.7L Cosori electric kettle into a stoneware tea mug on a bright snowy morning"
+  },
   {
     slug: "guides/levoit-top-fill-humidifier",
     eyebrow: "New · Winter Bedroom Air",
