@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "homeprotect-door-draft-stopper",
+    title: "HomeProtect 36\" Single-Sided Door Draft Stopper (Black)",
+    category: "Home",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Drafty front, bedroom & apartment doors (gaps up to 1.5\")",
+    whyPicked:
+      "Affordable no-drill peel-and-stick winter seal with abrasion-resistant black polyester fabric and trimmable 36\" × 1.8\" foam core — blocks cold drafts, hallway noise, light, dust, and cooking odors.",
+    features: [
+      "36\"L × 1.8\"W × 1.8\"Th (cut-to-fit doors up to 36\" wide, 1.5\" max gap)",
+      "Single-sided abrasion-resistant polyester sleeve (lightweight 6 oz)",
+      "Zero-drill adhesive install for interior & exterior doors"
+    ],
+    image: "assets/prod-door-draft-stopper.jpg",
+    imageAlt: "Smiling woman in a sage knit sweater pressing a matte black 36-inch door draft stopper snugly along the bottom of a white paneled winter apartment door",
+    amazonUrl: "https://link.amazon/B0enmTe3k",
+    guides: ["door-draft-stopper"]
+  },
+  {
     id: "dreo-smart-wall-heater",
     title: "DREO Smart Wall Heater, 1500W (White, Standard)",
     category: "Home",
@@ -356,6 +375,17 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/door-draft-stopper",
+    eyebrow: "New · Winter Draft Fix",
+    title: "Best Door Draft Stopper for Cold Apartments: Seal 1.5\" Gaps Without Drilling",
+    excerpt:
+      "Block icy winter drafts, hallway noise, and dust under doors with the HomeProtect 36-inch black single-sided seal — plus EPA ENERGY STAR facts & 5-point renter fit check.",
+    readTime: "7 min read",
+    updated: "December 31, 2026",
+    image: "assets/prod-door-draft-stopper.jpg",
+    imageAlt: "Smiling woman in a sage knit sweater pressing a matte black 36-inch door draft stopper snugly along the bottom of a white paneled winter apartment door"
+  },
   {
     slug: "guides/dreo-smart-wall-heater",
     eyebrow: "New · Winter Comfort",
