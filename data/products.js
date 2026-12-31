@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "levoit-top-fill-humidifier",
+    title: "Levoit Top-Fill Cool Mist Humidifier (Classic 160, 2.5L)",
+    category: "Home",
+    budgetTier: "25-50",
+    budgetLabel: "Check live price",
+    bestFor: "Dry winter bedrooms, nurseries & quiet home offices (up to 219 sq. ft.)",
+    whyPicked:
+      "Wide top-fill 2.5L tank refills cleanly without flipping, runs up to 25 hours at a sleep-quiet 25 dB (lights off), and features an easy-clean detachable base with auto shut-off.",
+    features: [
+      "2.5L top-fill tank · up to 25 hours runtime (219 sq. ft. coverage)",
+      "Whisper-quiet 25 dB ultrasonic cool mist + 360° rotating nozzle",
+      "Simple knob control, BPA-free build & auto shut-off safety"
+    ],
+    image: "assets/prod-levoit-humidifier.jpg",
+    imageAlt: "Smiling woman in oatmeal loungewear pouring clear water from a glass pitcher into the open top-fill 2.5L Levoit Classic 160 humidifier on a wooden winter nightstand",
+    amazonUrl: "https://link.amazon/B0in3PK4i",
+    guides: ["levoit-top-fill-humidifier"]
+  },
+  {
     id: "duck-window-insulation-kit",
     title: "Duck Brand Winter Window Insulation Kit (Clear, 10-Pack)",
     category: "Home",
@@ -394,6 +413,17 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/levoit-top-fill-humidifier",
+    eyebrow: "New · Winter Bedroom Air",
+    title: "Levoit Top-Fill Humidifier Review (2.5L Classic 160): Quiet, Easy-Clean Winter Comfort",
+    excerpt:
+      "Refill cleanly from the top with zero tank flipping — 25 dB sleep quiet, up to 25 hours runtime, auto shut-off, and official EPA 30–50% humidity care habits.",
+    readTime: "7 min read",
+    updated: "December 31, 2026",
+    image: "assets/prod-levoit-humidifier.jpg",
+    imageAlt: "Smiling woman in oatmeal loungewear pouring clear water from a glass pitcher into the open top-fill 2.5L Levoit Classic 160 humidifier on a wooden winter nightstand"
+  },
   {
     slug: "guides/window-insulation-kit",
     eyebrow: "New · Winter Window Seal",
