@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "dreo-smart-wall-heater",
+    title: "DREO Smart Wall Heater, 1500W (White, Standard)",
+    category: "Home",
+    budgetTier: "over-50",
+    budgetLabel: "Check live price",
+    bestFor: "Bedrooms, home offices & floor-free winter warmth",
+    whyPicked:
+      "Mounts flat off the floor with an included drilling guide while delivering 1500W PTC ceramic heat, 120° wide oscillation, a 41–95°F thermostat (1°F steps), 24H timer, and DREO app/Alexa control.",
+    features: [
+      "1500W / 120V (12.5A) forced-air PTC heater rated for 215 sq. ft.",
+      "120° wide oscillation & auto-dimming LED panel for bedroom sleep",
+      "Wi-Fi app scheduling, Alexa/Google Home voice & handheld remote"
+    ],
+    image: "assets/prod-dreo-wall-heater.jpg",
+    imageAlt: "Woman adjusting the white wall-mounted DREO Smart Wall Heater with its remote in a sunlit winter home office",
+    amazonUrl: "https://link.amazon/B02LEYXhE",
+    guides: ["dreo-smart-wall-heater"]
+  },
+  {
     id: "gashell-wire-shelf-covers",
     title: "Gashell 4-Pack Bamboo Wire Shelf Covers (33\"W × 16\"D × 2.5\"H)",
     category: "Pantry",
@@ -337,6 +356,17 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/dreo-smart-wall-heater",
+    eyebrow: "New · Winter Comfort",
+    title: "DREO Smart Wall Heater (1500W): Floor-Free Warmth for Chilly Bedrooms & Offices",
+    excerpt:
+      "Save floor space with 120° wide oscillation, 41–95°F thermostat (1°F steps), 24H timer, and DREO app/Alexa control — plus essential CPSC 3-foot wall-mount safety tips.",
+    readTime: "7 min read",
+    updated: "December 31, 2026",
+    image: "assets/prod-dreo-wall-heater.jpg",
+    imageAlt: "Woman adjusting the white wall-mounted DREO Smart Wall Heater with its remote in a sunlit winter home office"
+  },
   {
     slug: "guides/how-to-cover-wire-pantry-shelves",
     eyebrow: "New · Wire Shelf Fix",
