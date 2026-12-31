@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "duck-window-insulation-kit",
+    title: "Duck Brand Winter Window Insulation Kit (Clear, 10-Pack)",
+    category: "Home",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Drafty single-pane apartment & home windows (up to 10 panes)",
+    whyPicked:
+      "Continuous 62\" × 210\" clear heat-shrink film rolls mean no pre-measuring — installs cleanly with scissors and a hair dryer for crystal-clear winter draft protection across 10 standard 3'×5' windows.",
+    features: [
+      "2 rolls of clear film (62\" × 210\" each / 180.83 sq. ft. total)",
+      "4 rolls of double-sided window tape (0.5\" × 42 ft each)",
+      "Fits clean, dry painted/finished wood, aluminum & vinyl trim"
+    ],
+    image: "assets/prod-window-insulation-kit.jpg",
+    imageAlt: "Smiling woman in a cream cable-knit sweater using a white hair dryer to shrink crystal-clear winter insulation film over a snowy apartment window",
+    amazonUrl: "https://link.amazon/B0cKwicVc",
+    guides: ["window-insulation-kit"]
+  },
+  {
     id: "homeprotect-door-draft-stopper",
     title: "HomeProtect 36\" Single-Sided Door Draft Stopper (Black)",
     category: "Home",
@@ -375,6 +394,17 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/window-insulation-kit",
+    eyebrow: "New · Winter Window Seal",
+    title: "Duck Window Insulation Kit Review (10-Pack): Seal Drafty Winter Windows Clear & Tight",
+    excerpt:
+      "Stop icy drafts pouring off old windows with 2 rolls of 62×210 in. clear heat-shrink film + 4 tape rolls — installs with scissors & a hair dryer. Plus DOE heat-loss facts & paint-safe removal.",
+    readTime: "7 min read",
+    updated: "December 31, 2026",
+    image: "assets/prod-window-insulation-kit.jpg",
+    imageAlt: "Smiling woman in a cream cable-knit sweater using a white hair dryer to shrink crystal-clear winter insulation film over a snowy apartment window"
+  },
   {
     slug: "guides/door-draft-stopper",
     eyebrow: "New · Winter Draft Fix",
