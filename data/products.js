@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "bedsure-heated-throw-blanket",
+    title: "Bedsure Heated Throw Blanket (50\"×60\", Grey, Flannel & Sherpa)",
+    category: "Home",
+    budgetTier: "25-50",
+    budgetLabel: "Check live price",
+    bestFor: "Cozy sofa evenings, home office desks & 100W personal warmth",
+    whyPicked:
+      "Plush 220 GSM flannel top + 200 GSM sherpa backing delivers fast, soft warmth on just 100W — with 6 heat levels, 6 timers (1–10H), Preheat mode, 8-hour auto shut-off, and ETL/FCC certification.",
+    features: [
+      "50\" × 60\" throw (3.28 lbs) · machine washable with detachable cord",
+      "6 heat levels, 1–10H timers, Preheat mode & 8H auto shut-off",
+      "100W / 120V AC energy saver · ETL & FCC certified"
+    ],
+    image: "assets/prod-bedsure-heated-blanket.jpg",
+    imageAlt: "Smiling woman in a cream cable-knit turtleneck wrapped in the grey flannel and white sherpa Bedsure 50x60 heated throw blanket holding its white digital controller",
+    amazonUrl: "https://link.amazon/B0az773A6",
+    guides: ["bedsure-heated-throw-blanket"]
+  },
+  {
     id: "cosori-electric-kettle",
     title: "Cosori 1.7L Glass Electric Kettle (No Plastic Contact, Black)",
     category: "Kitchen",
@@ -432,6 +451,17 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/bedsure-heated-throw-blanket",
+    eyebrow: "New · Cozy Winter Throw",
+    title: "Bedsure Heated Blanket Throw Review (50×60\"): Warm Couch Nights on 100 Watts",
+    excerpt:
+      "Plush grey flannel & white sherpa throw with Preheat mode, 6 heat levels, 1–10H timers, 8H default auto shut-off, and ETL/FCC safety — plus CPSC cord-safety habits.",
+    readTime: "6 min read",
+    updated: "December 31, 2026",
+    image: "assets/prod-bedsure-heated-blanket.jpg",
+    imageAlt: "Smiling woman in a cream cable-knit turtleneck wrapped in the grey flannel and white sherpa Bedsure 50x60 heated throw blanket holding its white digital controller"
+  },
   {
     slug: "guides/cosori-electric-kettle",
     eyebrow: "New · Winter Tea & Coffee",
