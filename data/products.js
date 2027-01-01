@@ -452,6 +452,39 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/cozy-winter-apartment-checklist",
+    eyebrow: "New · Winter Pillar Guide",
+    title: "The Complete Cozy Winter Apartment Checklist: 6 Smart Fixes for Drafts, Dry Air & Cold Nights",
+    excerpt:
+      "Turn a chilly, dry rental into a calm winter sanctuary: under-door draft stoppers, clear window film, 1500W wall heating, quiet humidifiers, plastic-free kettles, and 100W heated throws.",
+    readTime: "10 min read",
+    updated: "January 1, 2027",
+    image: "assets/prod-winter-apartment-pillar.jpg",
+    imageAlt: "Smiling woman in cozy cream winter knitwear relaxing in a bright, warm apartment living room with sealed windows, warm throw blanket, humidifier, and hot tea"
+  },
+  {
+    slug: "guides/heated-blanket-vs-space-heater",
+    eyebrow: "New · Honest Comparison",
+    title: "Heated Blanket vs. Space Heater (100W vs. 1500W): Which Saves More in Winter?",
+    excerpt:
+      "Honest side-by-side kWh math comparing a 100W heated throw blanket vs. a 1500W wall-mounted space heater — covering CPSC/NFPA safety, dry indoor air, and room-by-room picks.",
+    readTime: "8 min read",
+    updated: "January 1, 2027",
+    image: "assets/prod-blanket-vs-heater.jpg",
+    imageAlt: "Smiling woman holding a stoneware mug wrapped in a grey sherpa heated throw blanket in a sunlit winter apartment next to a white wall-mounted space heater"
+  },
+  {
+    slug: "guides/how-to-keep-cold-apartment-warm",
+    eyebrow: "New · Winter Problem Solver",
+    title: "How to Keep a Cold Apartment Warm in Winter Without Raising Your Heat Bill",
+    excerpt:
+      "Freezing floors and drafty windows every January? Follow 7 renter-friendly fixes backed by U.S. DOE and EPA ENERGY STAR guidance — sealing doors, windows, sun habits, and 100W warmth.",
+    readTime: "8 min read",
+    updated: "January 1, 2027",
+    image: "assets/prod-cold-apartment-warm.jpg",
+    imageAlt: "Smiling woman in a warm knit sweater enjoying a cozy sunlit winter apartment with draft-sealed door, clear insulated windows, and a soft throw blanket"
+  },
+  {
     slug: "guides/bedsure-heated-throw-blanket",
     eyebrow: "New · Cozy Winter Throw",
     title: "Bedsure Heated Blanket Throw Review (50×60\"): Warm Couch Nights on 100 Watts",
