@@ -429,22 +429,35 @@
     });
   }
 
-  // Smooth scroll-reveal for editorial sections
-  const revealEls = document.querySelectorAll(".reveal");
+  // Smooth scroll-reveal for editorial sections (threshold: 0 prevents tall sections from staying hidden on mobile)
+  const revealEls = Array.from(document.querySelectorAll(".reveal"));
   if (revealEls.length) {
+    function revealVisible() {
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      revealEls.forEach((el) => {
+        if (el.classList.contains("is-visible")) return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top < vh + 60) {
+          el.classList.add("is-visible");
+        }
+      });
+    }
+
     if ("IntersectionObserver" in window) {
       const io = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
-            if (entry.isIntersecting) {
+            if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight + 60) {
               entry.target.classList.add("is-visible");
               io.unobserve(entry.target);
             }
           });
         },
-        { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
+        { threshold: 0, rootMargin: "0px 0px 40px 0px" }
       );
       revealEls.forEach((el) => io.observe(el));
+      window.addEventListener("scroll", revealVisible, { passive: true });
+      revealVisible();
     } else {
       revealEls.forEach((el) => el.classList.add("is-visible"));
     }
