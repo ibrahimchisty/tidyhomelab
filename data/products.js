@@ -11,6 +11,101 @@
  */
 window.PRODUCTS = [
   {
+    id: "under-bed-storage-containers",
+    title: "Low-Profile Under Bed Storage Containers (Clear Lid, Breathable)",
+    category: "Home",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Off-season sweaters, spare bedding & small-apartment closets",
+    whyPicked:
+      "Turns dead clearance beneath platform and rail beds into calm, dust-free storage with clear vinyl viewing tops, two-way zippers, and reinforced stitched pull handles.",
+    features: [
+      "Low-profile ~6\" height · fits most rail & platform frames",
+      "Clear top viewing window + breathable non-woven fabric",
+      "Stitched front & side handles · folds flat when empty"
+    ],
+    image: "assets/prod-under-bed-storage.jpg",
+    imageAlt: "Editorial illustration of a low-profile grey fabric under-bed storage container with clear window holding folded winter sweaters",
+    amazonUrl: "https://www.amazon.com/s?k=under+bed+storage+containers+clear+lid+breathable",
+    guides: ["under-bed-storage-containers-guide"]
+  },
+  {
+    id: "electric-milk-frother",
+    title: "Electric Milk Frother Handheld Wand (USB-C Rechargeable)",
+    category: "Coffee Bar",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Winter lattes, iced cold foam, matcha & small coffee corners",
+    whyPicked:
+      "Drawer-sized 304 stainless steel whisk delivers creamy foam in 20 seconds right inside your mug — zero extra pitcher clutter and a 15-second warm rinse habit.",
+    features: [
+      "USB-C rechargeable multi-speed torque (low for matcha, high for foam)",
+      "Food-grade 304 stainless steel shaft & whisk tip",
+      "Compact slim footprint · rinses clean in 15 seconds"
+    ],
+    image: "assets/prod-milk-frother.jpg",
+    imageAlt: "Editorial illustration of a matte black handheld electric milk frother swirling creamy latte foam in a glass mug",
+    amazonUrl: "https://www.amazon.com/s?k=electric+milk+frother+handheld+usb+rechargeable",
+    guides: ["electric-milk-frother-guide"]
+  },
+  {
+    id: "lazy-susan-turntable-2pack",
+    title: "Clear Lazy Susan Turntable Organizer (2-Pack, 10\"–12\")",
+    category: "Pantry",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Deep pantry shelves, oils, vinegar & refrigerator condiments",
+    whyPicked:
+      "High-rim clear BPA-free turntables glide smoothly on stainless steel ball bearings so back-row jars stop expiring out of sight in deep cabinets and fridges.",
+    features: [
+      "Clear BPA-free PET/acrylic with 3\"+ tall tip-resistant rims",
+      "Smooth stainless steel ball-bearing rotation track",
+      "Fridge-safe & wipe-clean (hand wash recommended)"
+    ],
+    image: "assets/prod-lazy-susan.jpg",
+    imageAlt: "Editorial illustration of a clear rotating lazy susan organizer holding olive oil, honey, and spice jars",
+    amazonUrl: "https://www.amazon.com/s?k=clear+lazy+susan+turntable+organizer+pantry+fridge+2+pack",
+    guides: ["lazy-susan-pantry-fridge-guide"]
+  },
+  {
+    id: "waterproof-boot-tray",
+    title: "Waterproof Raised-Rim Boot Tray (Entryway Snow & Salt Mat)",
+    category: "Home",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Winter slush, road salt, wet boots & narrow apartment halls",
+    whyPicked:
+      "Seamless molded rubber or heavy plastic basin with a 1.25\"+ raised lip locks melting snow and gritty ice-melt off oak and laminate floors — dumps and rinses in seconds.",
+    features: [
+      "Raised 1.25\"–1.5\" spill-proof lip · zero leaking seams",
+      "Interior drainage ribs lift wet soles above meltwater",
+      "Salt- & rust-proof · doubles as plant or pet-bowl mat"
+    ],
+    image: "assets/prod-boot-tray.jpg",
+    imageAlt: "Editorial illustration of two brown winter boots resting neatly on a matte charcoal raised-rim waterproof boot tray",
+    amazonUrl: "https://www.amazon.com/s?k=waterproof+rubber+boot+tray+entryway+raised+lip",
+    guides: ["waterproof-boot-tray-entryway"]
+  },
+  {
+    id: "thermal-blackout-curtains",
+    title: "Thermal Insulated Blackout Curtains (Triple-Weave Set)",
+    category: "Home",
+    budgetTier: "25-50",
+    budgetLabel: "Check live price",
+    bestFor: "Drafty winter windows, bedrooms & living room glare control",
+    whyPicked:
+      "Dense multi-layer triple-weave panels trap a buffer of still air beside cold winter glass, soften street noise, and help hold daytime warmth inside after sunset.",
+    features: [
+      "Triple-weave or thermal-lined blackout light & chill barrier",
+      "Standard grommet or back-tab headers for easy hanging",
+      "Machine washable (check tag) · year-round summer/winter use"
+    ],
+    image: "assets/prod-thermal-curtains.jpg",
+    imageAlt: "Editorial illustration of oat-beige thermal insulated blackout curtains framing a snowy winter apartment window",
+    amazonUrl: "https://www.amazon.com/s?k=thermal+insulated+blackout+curtains+triple+weave",
+    guides: ["thermal-insulated-blackout-curtains"]
+  },
+  {
     id: "bedsure-heated-throw-blanket",
     title: "Bedsure Heated Throw Blanket (50\"×60\", Grey, Flannel & Sherpa)",
     category: "Home",
@@ -451,6 +546,61 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/under-bed-storage-containers-guide",
+    eyebrow: "New · Small Apartment Reset",
+    title: "Under Bed Storage Containers Guide: Reclaim Small Apartment Closet Space",
+    excerpt:
+      "Turn dead clearance beneath your bed into calm, dust-free seasonal storage: fabric vs. hard plastic, height clearance math, clear lids, and EPA moisture-safe habits.",
+    readTime: "8 min read",
+    updated: "January 2, 2027",
+    image: "assets/prod-under-bed-storage.jpg",
+    imageAlt: "Editorial illustration of a low-profile grey fabric under-bed storage container with clear window holding folded winter sweaters"
+  },
+  {
+    slug: "guides/electric-milk-frother-guide",
+    eyebrow: "New · Home Coffee Corner",
+    title: "Electric Milk Frother Guide: Handheld Wand vs. Countertop Steamer for Home Lattes",
+    excerpt:
+      "Compare drawer-sized handheld wands vs. countertop steamers, USB-C vs. AA power, whole vs. barista oat milk foam, and a 15-second electrical-safe rinse habit.",
+    readTime: "7 min read",
+    updated: "January 2, 2027",
+    image: "assets/prod-milk-frother.jpg",
+    imageAlt: "Editorial illustration of a matte black handheld electric milk frother swirling creamy latte foam in a glass mug"
+  },
+  {
+    slug: "guides/lazy-susan-pantry-fridge-guide",
+    eyebrow: "New · Pantry & Fridge Reset",
+    title: "Lazy Susan Organizer Guide: How to Fix Deep Pantries & Fridges Fast",
+    excerpt:
+      "Master deep cabinets with the right rotating turntable: 9\" vs. 12\" sizing, clear acrylic vs. bamboo rims, wire-shelf liners, and FDA 40°F refrigerator airflow.",
+    readTime: "8 min read",
+    updated: "January 2, 2027",
+    image: "assets/prod-lazy-susan.jpg",
+    imageAlt: "Editorial illustration of a clear rotating lazy susan organizer holding olive oil, honey, and spice jars"
+  },
+  {
+    slug: "guides/waterproof-boot-tray-entryway",
+    eyebrow: "New · Winter Entryway",
+    title: "Best Waterproof Boot Tray for Winter Entryways: Stop Snow, Mud & Road Salt",
+    excerpt:
+      "Protect hardwood and laminate apartment floors from winter slush and ice-melt salt: rubber vs. recycled plastic, 1.25\"+ rim height, hallway sizing & EPA drying habits.",
+    readTime: "7 min read",
+    updated: "January 2, 2027",
+    image: "assets/prod-boot-tray.jpg",
+    imageAlt: "Editorial illustration of two brown winter boots resting neatly on a matte charcoal raised-rim waterproof boot tray"
+  },
+  {
+    slug: "guides/thermal-insulated-blackout-curtains",
+    eyebrow: "New · Winter Home Guide",
+    title: "Thermal Insulated Blackout Curtains: Do They Really Keep Winter Cold Out?",
+    excerpt:
+      "Honest guide to thermal drapes: U.S. DOE 30% window heat-loss facts, triple-weave vs. foam-backed layers, 1.5–2× width math, and radiator clearance safety.",
+    readTime: "8 min read",
+    updated: "January 2, 2027",
+    image: "assets/prod-thermal-curtains.jpg",
+    imageAlt: "Editorial illustration of oat-beige thermal insulated blackout curtains framing a snowy winter apartment window"
+  },
   {
     slug: "guides/cozy-winter-apartment-checklist",
     eyebrow: "New · Winter Pillar Guide",
